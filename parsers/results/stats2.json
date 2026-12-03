@@ -1,0 +1,1728 @@
+{
+ "failures": {
+  "ovisocr3": {
+   "empty_or_missing": 1,
+   "token_limit": 4,
+   "pages": [
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_004.png",
+    "newspaper_0b1bb8d03b4287eb95f67b68c2cf9f92_1.jpg",
+    "newspaper_Chicago Tribune_0801@magazinesclubnew_page_019.png",
+    "page-b3394f89-fe60-4f69-a0ee-aca79889950d.png",
+    "page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8.png"
+   ]
+  },
+  "ovisocr2": {
+   "empty_or_missing": 0,
+   "token_limit": 11,
+   "pages": [
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_001.png",
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_004.png",
+    "newspaper_0b1bb8d03b4287eb95f67b68c2cf9f92_1.jpg",
+    "newspaper_b615618f3cdb0f2c13ffb5865dea799c_1.jpg",
+    "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95.png",
+    "page-56023e3d-ae9b-486d-b7bb-419624d18356.png",
+    "page-aae359c6-5e6e-4e18-9187-2e9d55b6e9bd.png",
+    "page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8.png",
+    "page-c7a51204-5142-4c7a-bc9d-1faf1fe1be02.png",
+    "yanbaopptmerge_yanbaoPPT_4570.jpg",
+    "yanbaopptmerge_yanbaoPPT_4770.jpg"
+   ]
+  },
+  "paddleocrvl16": {
+   "empty_or_missing": 1,
+   "token_limit": 0,
+   "pages": [
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_004.png"
+   ]
+  },
+  "mineru25pro": {
+   "empty_or_missing": 2,
+   "token_limit": 0,
+   "pages": [
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_001.png",
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_004.png"
+   ]
+  },
+  "glmocr": {
+   "empty_or_missing": 1,
+   "token_limit": 0,
+   "pages": [
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_004.png"
+   ]
+  },
+  "wevisdoc": {
+   "empty_or_missing": 15,
+   "token_limit": 0,
+   "pages": [
+    "jiaocaineedrop_jiaocai_needrop_en_1141.jpg",
+    "newspaper_0b1bb8d03b4287eb95f67b68c2cf9f92_1.jpg",
+    "newspaper_17f81b80831d8d58564b9c8e3cf79261_1.jpg",
+    "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032.png",
+    "newspaper_Daily Mirror 2025-1-8@magazinesclubnew_page_034.png",
+    "newspaper_The Wall Street Journal - 2025-01-08@magazinesclubnew_page_018.png",
+    "newspaper_TheWashingtonPost-2025-01-08@magazinesclubnew_page_042.png",
+    "newspaper_USAToday-2025-01-08@magazinesclubnew_page_024.png",
+    "page-27a46d41-49b5-4562-a546-6cbbafd23a81.png",
+    "page-56023e3d-ae9b-486d-b7bb-419624d18356.png",
+    "page-9f6bc620-1983-4503-bb0f-f9c7949ccb77.png",
+    "page-c7a51204-5142-4c7a-bc9d-1faf1fe1be02.png",
+    "yanbaopptmerge_abef2a4978ae4d13e931f0392502bd40.pdf_1130.jpg",
+    "yanbaopptmerge_yanbaoPPT_4570.jpg",
+    "yanbaopptmerge_yanbaoPPT_6130.jpg"
+   ]
+  },
+  "xiaomi_e2e": {
+   "empty_or_missing": 0,
+   "token_limit": 0,
+   "pages": []
+  },
+  "lightonocr2": {
+   "empty_or_missing": 0,
+   "token_limit": 149,
+   "pages": [
+    "PPT_1001115_eng_page_015.png",
+    "book_en_[\u642c\u4e66\u5320#893][Pyomo\u2014Optimization Modeling in Python].2012.\u82f1\u6587\u7248_page_016.png",
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_001.png",
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0b\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5B\u7535\u5b50\u8bfe\u672c_page_046.png",
+    "docstructbench_enbook-zlib-o.O-17208435.pdf_105.jpg",
+    "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4.jpg",
+    "docstructbench_llm-raw-scihub-o.O-chem.200701981.pdf_9.jpg",
+    "docstructbench_llm-raw-scihub-o.O-ijc.22994.pdf_3.jpg",
+    "docstructbench_llm-raw-scihub-o.O-s00374-006-0103-8.pdf_11.jpg",
+    "eastmoney_5f75d8df19ab34c706ae823d8ed54f845b6a693e31c0fae19b16cdd94c32a636.pdf_2.jpg",
+    "eastmoney_6e1cdb75430fe7d7a7757754d163d1a4a8a1c2a3fca38b74a8a2e8df009f2ce0.pdf_2.jpg",
+    "eastmoney_7f55aa1223310144165074707803522240cf20120b15f5d78fdf61eb4dcefba3.pdf_2.jpg",
+    "eastmoney_c1c12db90c6ecfae16a8eafa49caecfbc0e5f5654140320fe127f7c09bde96c9.pdf_1.jpg",
+    "eastmoney_ea59610b9b1a8f0df46f7a89da1116cbf256c772e1148f26017991e28c8bca21.pdf_18.jpg",
+    "jiaocaineedrop_2017.pdf_0.jpg",
+    "jiaocaineedrop_jiaocai_needrop_en_2839.jpg",
+    "jiaocaineedrop_jiaocai_needrop_en_3341.jpg",
+    "jiaocaineedrop_jiaocai_needrop_en_349.jpg",
+    "jiaocaineedrop_jiaocai_needrop_en_3713.jpg",
+    "jiaocaineedrop_jiaocai_needrop_en_377.jpg",
+    "jiaocaineedrop_jiaocai_needrop_en_482.jpg",
+    "jiaocaineedrop_jiaocai_needrop_en_922.jpg",
+    "magazine_TheEconomist.2024.02.24_page_076.png",
+    "newspaper_019d4d5296ba8f1c21277d72fb0cf0db_1.jpg",
+    "newspaper_01f020903d7bc4b3fc69f500f41eb77e_1.jpg",
+    "newspaper_028a1dd5500fbd774e4d85df3c460c4d_1.jpg",
+    "newspaper_02912feb79994ae24665509d964ad9ce_1.jpg",
+    "newspaper_0b1bb8d03b4287eb95f67b68c2cf9f92_1.jpg",
+    "newspaper_0b86dae4d8f328a0e79d9ac394000dec_1.jpg",
+    "newspaper_0ce88e1e131aef7a59d0533be36870de_1.jpg",
+    "newspaper_0cfb8a42b5d4194d8c73dba0cdf6256c_1.jpg",
+    "newspaper_14b9d21f7fed39fb42849e9cde233930_1.jpg",
+    "newspaper_17f81b80831d8d58564b9c8e3cf79261_1.jpg",
+    "newspaper_1cddf9d22ca549f3a86cf1512a3110cc_1.jpg",
+    "newspaper_2140e879cd0d3c1b5ba2ea1e3a75aab6_1.jpg",
+    "newspaper_26f4ed67a5e8922e7d42b35d317ebf4b_1.jpg",
+    "newspaper_2a645bfcbcd473423581cd9f1ceb778e_1.jpg",
+    "newspaper_2a6b4fa088699701a6fa9ccecfb5c25d_1.jpg",
+    "newspaper_2c69e142b52dbb30cac2cb11d3eb25e5_1.jpg",
+    "newspaper_2de954934f60ac538c5bd5dc40833a61_1.jpg",
+    "newspaper_35352f94db65d19e097395380498ec15_1.jpg",
+    "newspaper_354720d92a632709eb8e61795b191390_1.jpg",
+    "newspaper_35bdaa11dec104ccbdc9e19ac8527d21_1.jpg",
+    "newspaper_401c73055b88a62c479edd3d490cea8a_1.jpg",
+    "newspaper_41a09cb64841567c220d8cac3c1cc193_1.jpg",
+    "newspaper_4790b51e8fa793743699647c09a93ccb_1.jpg",
+    "newspaper_4b4ad1f6cba28a4844d7ffa9306223a4_1.jpg",
+    "newspaper_4cec63ef5a813c5a49dd8e577f3180e7_1.jpg",
+    "newspaper_571a946262006cd89199b67353c408b8_1.jpg",
+    "newspaper_5a8b7563a3262beecbecd7ddd3ef8827_1.jpg",
+    "newspaper_5aedf678eff04d8ebac3692d54103e19_1.jpg",
+    "newspaper_5bba361b0a5ca11745edbef140e2a431_1.jpg",
+    "newspaper_5c4e17f22cdc19d414a3c521f631c899_1.jpg",
+    "newspaper_5d4b8e73eacbc6ecac0d7b1396fd01d7_1.jpg",
+    "newspaper_5e8bcc55b922fd521a667c6ef01027d5_1.jpg",
+    "newspaper_635e4e6a64cf2ccfb2560f9b6dfe24b5_1.jpg",
+    "newspaper_6d2b5f833fe20785bc395f757524cb05_1.jpg",
+    "newspaper_6fa919bfb48695bc785d9f326e3cdd36_1.jpg",
+    "newspaper_73fc8720a9b2798307ba43a8b8e47b5e_1.jpg",
+    "newspaper_74fc3b01b2cc4a7e6ca0f1af2b998187_1.jpg",
+    "newspaper_75bb60c3be9959e1be400d6b8281fea1_1.jpg",
+    "newspaper_7746db2ad2ea24c827eac60244375bbf_1.jpg",
+    "newspaper_8076765115f6c402e81c6bfb48139bc2_1.jpg",
+    "newspaper_87769622e073730af94822416c60c710_1.jpg",
+    "newspaper_95f2062735b213b3d7d471a48d5ec71b_1.jpg",
+    "newspaper_9729b78cbf9f2820b9f257fff7e3171b_1.jpg",
+    "newspaper_9bb9e05d38b370251a4b0a8d070d1d55_1.jpg",
+    "newspaper_9eafddb83b0f7f99c42ff364b080e2c1_1.jpg",
+    "newspaper_Chicago Tribune_0801@magazinesclubnew_page_015.png",
+    "newspaper_Chicago Tribune_0801@magazinesclubnew_page_019.png",
+    "newspaper_Daily Star 2025-1-8@magazinesclubnew_page_060.png",
+    "newspaper_The Globe and Mail - 2025-1-8@magazinesclubnew_page_014.png",
+    "newspaper_The Globe and Mail - 2025-1-8@magazinesclubnew_page_018.png",
+    "newspaper_The Guardian UK_0801@magazinesclubnew_page_052.png",
+    "newspaper_The Wall Street Journal - 2025-01-08@magazinesclubnew_page_004.png",
+    "newspaper_The Wall Street Journal - 2025-01-08@magazinesclubnew_page_009.png",
+    "newspaper_The Wall Street Journal - 2025-01-08@magazinesclubnew_page_018.png",
+    "newspaper_The Wall Street Journal - 2025-01-08@magazinesclubnew_page_021.png",
+    "newspaper_TheBostonGlobe-2025-1-8@magazinesclubnew_page_003.png",
+    "newspaper_TheBostonGlobe-2025-1-8@magazinesclubnew_page_011.png",
+    "newspaper_TheBostonGlobe-2025-1-8@magazinesclubnew_page_025.png",
+    "newspaper_TheBostonGlobe-2025-1-8@magazinesclubnew_page_033.png",
+    "newspaper_TheWashingtonPost-2025-01-08@magazinesclubnew_page_042.png",
+    "newspaper_a105e3b0ddb10be6a596f76407c79180_1.jpg",
+    "newspaper_a15057349a86850e55b084c235fa2f22_1.jpg",
+    "newspaper_a7666484ee01a811247e52f784164cbb_1.jpg",
+    "newspaper_a9c9e3816aa5cb6866d02c10273dc665_1.jpg",
+    "newspaper_b615618f3cdb0f2c13ffb5865dea799c_1.jpg",
+    "newspaper_b95d1d8eb0d756cc94a5d8b5db3cf69b_1.jpg",
+    "newspaper_bd75af5f4791aa56ef05ce2443e8a7e0_1.jpg",
+    "newspaper_c0794b9574ba55a589418fa1ae160b9a_1.jpg",
+    "newspaper_c3c88b76543e2caf044c9f7689f23ec9_1.jpg",
+    "newspaper_c79c0c10a5df54b21bccad8f64063ffa_1.jpg",
+    "newspaper_c8e8e00e1b1a70aa44afd1fbdaf59430_1.jpg",
+    "newspaper_c9147e07a59fdd1194da22f2ec07dd1c_1.jpg",
+    "newspaper_c9e9b3e7b8a5f5a5b59304a9924c41b9_1.jpg",
+    "newspaper_d1716a12000a38e1e4c0bf66309558db_1.jpg",
+    "newspaper_d6cd76e5afe881630173bd4921531a4b_1.jpg",
+    "newspaper_d84e38031cf03d3fd4649910cf0ecce1_1.jpg",
+    "newspaper_dd99f17cad0992a54fdf424b1c5e86ee_1.jpg",
+    "newspaper_e3842a5681ef54c62a58804adec06c3f_1.jpg",
+    "newspaper_e567840b2e327602422573ccdc1c4275_1.jpg",
+    "newspaper_e6083de4647ef28434cb6a598b073ae4_1.jpg",
+    "newspaper_e62730aaeb9b509119e0c3699ac18201_1.jpg",
+    "newspaper_e6ddb0246224fb8bd8788e6cc7839021_1.jpg",
+    "newspaper_e7246d706077d2064a6e667dfc73925e_1.jpg",
+    "newspaper_e81b9b3561d4d4e865ff6713782fd432_1.jpg",
+    "newspaper_eb569707cf5621d4c71d5898216cdb17_1.jpg",
+    "newspaper_ef5c785d9cc21ccf6b73d143f231b5c5_1.jpg",
+    "newspaper_f1de032fb6a25cf85c85c15cb2d2a63a_1.jpg",
+    "newspaper_f36d00fe3544ae72725aac9dc7f19aa8_1.jpg",
+    "newspaper_fe2c8b45b2a086cd75984640bb3080e1_1.jpg",
+    "notes_1ba14cb325bc448f7201b20502ecf2b5_124.jpg",
+    "notes_1ba14cb325bc448f7201b20502ecf2b5_97.jpg",
+    "notes_f7f010b78016aeebd76e56d9283eb67f_5.jpg",
+    "page-035cb436-c01e-41db-b40e-8977678777eb.png",
+    "page-07088b2f-f9d6-4c38-9c97-d7f98bc3d556.png",
+    "page-0b772bee-71ec-4d4a-a406-d7691b1a6e86.png",
+    "page-0cbdcfa9-3248-4e54-8704-2bc73e6d29e7.png",
+    "page-14a6b411-9097-4eec-86da-92075868d243.png",
+    "page-213e6a57-ba81-4afb-8184-2e1cf2a7664d.png",
+    "page-27a46d41-49b5-4562-a546-6cbbafd23a81.png",
+    "page-38fc7c6b-80ed-46be-bb53-29986a63ad3e.png",
+    "page-3ce15378-6ffd-4f3c-9473-8b897451c770.png",
+    "page-458ab820-615f-42fe-af33-3a8fb15ad691.png",
+    "page-56023e3d-ae9b-486d-b7bb-419624d18356.png",
+    "page-5a104368-22a2-440a-a1aa-49b7d1eb57f0.png",
+    "page-68e347d8-6f34-431b-a2a2-549b3634dabc.png",
+    "page-8d707810-de48-43ba-81a7-b976918e7be2.png",
+    "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png",
+    "page-92062914-ea02-4640-8f54-24623dba4388.png",
+    "page-9390721f-e06c-47ea-8b21-0f27c72df7b7.png",
+    "page-9f6bc620-1983-4503-bb0f-f9c7949ccb77.png",
+    "page-ab4f331b-e8f3-41fb-ba6b-8da5ade54983.png",
+    "page-b23ec9d4-e4aa-458f-8e65-c2c7f8e9dd46.png",
+    "page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8.png",
+    "page-be2ebf31-5f24-4d3e-97f0-4a8df7e773b4.png",
+    "page-c7771a62-5b6b-48f0-b591-6b657d26e125.png",
+    "page-dca64e05-1ce6-49ee-857a-9b5d05a87357.png",
+    "page-f222e5f3-8628-47cd-a0b6-40f62123228f.png",
+    "page-f3e750d8-8201-4a22-9419-9776798b7a32.png",
+    "page-f5b824d0-be81-48a9-aae6-3060d11a6503.png",
+    "page-f8c08102-a96d-4533-b3a1-dac6020513b5.png",
+    "scihub_journal.pone.0166577.pdf_5.jpg",
+    "yanbaopptmerge_e3b48594d5a2a6dc86b51244737f24867a0c1781e9f0e4fb52d96bbc6f9d95c7.pdf_3.jpg",
+    "yanbaopptmerge_yanbaoPPT_1090.jpg",
+    "yanbaopptmerge_yanbaoPPT_150.jpg",
+    "yanbaopptmerge_yanbaoPPT_820.jpg",
+    "yanbaor2_yanbaoPPT_3282.jpg"
+   ]
+  },
+  "xiaomi_2stage": {
+   "empty_or_missing": 2,
+   "token_limit": 0,
+   "pages": [
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_001.png",
+    "notes_f7f010b78016aeebd76e56d9283eb67f_5.jpg"
+   ]
+  },
+  "hunyuanocr15": {
+   "empty_or_missing": 3,
+   "token_limit": 0,
+   "pages": [
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_001.png",
+    "color_textbook_zhonggaokao_\u5c0f\u5b66_13.\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed\uff084-5\u5e74\u7ea7\uff09_\u4eba\u6559\u65b0\u8d77\u70b9\u4e94\u5e74\u7ea7\u82f1\u8bed\u4e0a\u518c_\u8bfe\u672c_\u4eba\u6559\u65b0\u8d77\u70b9\u82f1\u8bed5A\u7535\u5b50\u8bfe\u672c_page_004.png",
+    "yanbaopptmerge_yanbaoPPT_4975.jpg"
+   ]
+  }
+ },
+ "pairs_full": {
+  "summary": {
+   "n_pages": 1651,
+   "maxT_crit": 2.8859774315456006,
+   "unresolved_uncorrected": 6,
+   "unresolved_holm": 9,
+   "unresolved_maxT": 9,
+   "overall": {
+    "ovisocr3": 96.63061487527881,
+    "ovisocr2": 96.52536685866924,
+    "paddleocrvl16": 96.0774481383868,
+    "mineru25pro": 95.72790770726931,
+    "glmocr": 95.51709654631935,
+    "wevisdoc": 95.12222181037536
+   },
+   "ci95": {
+    "ovisocr3": [
+     96.18816826964202,
+     97.01618731368796
+    ],
+    "ovisocr2": [
+     96.0292101562005,
+     96.96235676712942
+    ],
+    "paddleocrvl16": [
+     95.60558688945208,
+     96.48991243687163
+    ],
+    "mineru25pro": [
+     95.16684715750097,
+     96.26660858595659
+    ],
+    "glmocr": [
+     94.9528857689098,
+     96.00240352624866
+    ],
+    "wevisdoc": [
+     94.28632324045911,
+     95.84524420156056
+    ]
+   }
+  },
+  "pairs": [
+   {
+    "pair": "ovisocr3 - ovisocr2",
+    "delta": 0.10524801660956484,
+    "ci95": [
+     -0.20017928020371017,
+     0.44340609790783847
+    ],
+    "p_boot": 0.503,
+    "p_holm": 0.97,
+    "simul95": [
+     -0.3660508207717404,
+     0.57654685399087
+    ]
+   },
+   {
+    "pair": "ovisocr3 - paddleocrvl16",
+    "delta": 0.5531667368920097,
+    "ci95": [
+     0.06403433767345171,
+     1.0344868675876997
+    ],
+    "p_boot": 0.031,
+    "p_holm": 0.217,
+    "simul95": [
+     -0.16989110843004107,
+     1.2762245822140605
+    ]
+   },
+   {
+    "pair": "ovisocr3 - mineru25pro",
+    "delta": 0.9027071680094991,
+    "ci95": [
+     0.33651623511294987,
+     1.434235584674816
+    ],
+    "p_boot": 0.001,
+    "p_holm": 0.011,
+    "simul95": [
+     0.09911367007840777,
+     1.7063006659405904
+    ]
+   },
+   {
+    "pair": "ovisocr3 - glmocr",
+    "delta": 1.113518328959458,
+    "ci95": [
+     0.5822647881061837,
+     1.6497283189285938
+    ],
+    "p_boot": 0.0,
+    "p_holm": 0.0,
+    "simul95": [
+     0.3286087160765112,
+     1.8984279418424046
+    ]
+   },
+   {
+    "pair": "ovisocr3 - wevisdoc",
+    "delta": 1.5083930649034443,
+    "ci95": [
+     0.7731712988714982,
+     2.3182229133610943
+    ],
+    "p_boot": 0.0,
+    "p_holm": 0.0,
+    "simul95": [
+     0.37791371283550323,
+     2.6388724169713855
+    ]
+   },
+   {
+    "pair": "ovisocr2 - paddleocrvl16",
+    "delta": 0.44791872028244484,
+    "ci95": [
+     -0.07092613129424698,
+     0.9571151141689224
+    ],
+    "p_boot": 0.087,
+    "p_holm": 0.43499999999999994,
+    "simul95": [
+     -0.30367504847870286,
+     1.1995124890435926
+    ]
+   },
+   {
+    "pair": "ovisocr2 - mineru25pro",
+    "delta": 0.7974591513999343,
+    "ci95": [
+     0.27452303592031274,
+     1.314841136967104
+    ],
+    "p_boot": 0.003,
+    "p_holm": 0.03,
+    "simul95": [
+     0.018938091356745512,
+     1.575980211443123
+    ]
+   },
+   {
+    "pair": "ovisocr2 - glmocr",
+    "delta": 1.008270312349893,
+    "ci95": [
+     0.4956562445545231,
+     1.5282483197978578
+    ],
+    "p_boot": 0.0,
+    "p_holm": 0.0,
+    "simul95": [
+     0.24022330177795592,
+     1.7763173229218303
+    ]
+   },
+   {
+    "pair": "ovisocr2 - wevisdoc",
+    "delta": 1.4031450482938794,
+    "ci95": [
+     0.6922505256445188,
+     2.1934163031869947
+    ],
+    "p_boot": 0.0,
+    "p_holm": 0.0,
+    "simul95": [
+     0.2991105422051805,
+     2.5071795543825783
+    ]
+   },
+   {
+    "pair": "paddleocrvl16 - mineru25pro",
+    "delta": 0.34954043111748945,
+    "ci95": [
+     -0.20071548750219,
+     0.8960937808069939
+    ],
+    "p_boot": 0.211,
+    "p_holm": 0.844,
+    "simul95": [
+     -0.4665723677846474,
+     1.1656532300196263
+    ]
+   },
+   {
+    "pair": "paddleocrvl16 - glmocr",
+    "delta": 0.5603515920674482,
+    "ci95": [
+     0.07044223901590634,
+     1.0565832885623418
+    ],
+    "p_boot": 0.025,
+    "p_holm": 0.2,
+    "simul95": [
+     -0.16859163936187493,
+     1.2892948234967714
+    ]
+   },
+   {
+    "pair": "paddleocrvl16 - wevisdoc",
+    "delta": 0.9552263280114346,
+    "ci95": [
+     0.2238759446746542,
+     1.7781721514935902
+    ],
+    "p_boot": 0.014,
+    "p_holm": 0.126,
+    "simul95": [
+     -0.19046265467607104,
+     2.10091531069894
+    ]
+   },
+   {
+    "pair": "mineru25pro - glmocr",
+    "delta": 0.21081116094995878,
+    "ci95": [
+     -0.41863842269615253,
+     0.7932729057909299
+    ],
+    "p_boot": 0.485,
+    "p_holm": 0.97,
+    "simul95": [
+     -0.663699424933336,
+     1.0853217468332534
+    ]
+   },
+   {
+    "pair": "mineru25pro - wevisdoc",
+    "delta": 0.6056858968939451,
+    "ci95": [
+     -0.019232485975165046,
+     1.3648127343272232
+    ],
+    "p_boot": 0.058,
+    "p_holm": 0.34800000000000003,
+    "simul95": [
+     -0.40835644196251386,
+     1.6197282357504041
+    ]
+   },
+   {
+    "pair": "glmocr - wevisdoc",
+    "delta": 0.39487473594398637,
+    "ci95": [
+     -0.38900237884100336,
+     1.2213326786484655
+    ],
+    "p_boot": 0.3,
+    "p_holm": 0.8999999999999999,
+    "simul95": [
+     -0.7729429784272372,
+     1.56269245031521
+    ]
+   }
+  ]
+ },
+ "pairs_common": {
+  "summary": {
+   "n_pages": 1627,
+   "maxT_crit": 2.835805193087382,
+   "unresolved_uncorrected": 6,
+   "unresolved_holm": 10,
+   "unresolved_maxT": 10,
+   "overall": {
+    "ovisocr3": 96.720698054593,
+    "ovisocr2": 96.63451766853224,
+    "paddleocrvl16": 96.138856804625,
+    "mineru25pro": 95.76798175021094,
+    "glmocr": 95.5869215416054,
+    "wevisdoc": 95.85467767942781
+   },
+   "ci95": {
+    "ovisocr3": [
+     96.29529356642858,
+     97.10000659798165
+    ],
+    "ovisocr2": [
+     96.18265329802395,
+     97.06727850189293
+    ],
+    "paddleocrvl16": [
+     95.69081840576241,
+     96.54462727566234
+    ],
+    "mineru25pro": [
+     95.18142257660503,
+     96.30226819083845
+    ],
+    "glmocr": [
+     95.06123524248471,
+     96.07586856477671
+    ],
+    "wevisdoc": [
+     95.26549118620915,
+     96.38831994515286
+    ]
+   },
+   "excluded_pages": 24
+  },
+  "pairs": [
+   {
+    "pair": "ovisocr3 - ovisocr2",
+    "delta": 0.08618038606076084,
+    "ci95": [
+     -0.23351811341521583,
+     0.39390093856226926
+    ],
+    "p_boot": 0.602,
+    "p_holm": 1.0,
+    "simul95": [
+     -0.3668968742223618,
+     0.5392576463438834
+    ]
+   },
+   {
+    "pair": "ovisocr3 - paddleocrvl16",
+    "delta": 0.5818412499680079,
+    "ci95": [
+     0.11578747376985418,
+     1.0403407384347358
+    ],
+    "p_boot": 0.015,
+    "p_holm": 0.135,
+    "simul95": [
+     -0.10073694721268023,
+     1.264419447148696
+    ]
+   },
+   {
+    "pair": "ovisocr3 - wevisdoc",
+    "delta": 0.866020375165192,
+    "ci95": [
+     0.30989012430802065,
+     1.4302915035151302
+    ],
+    "p_boot": 0.003,
+    "p_holm": 0.033,
+    "simul95": [
+     0.07057898676994434,
+     1.6614617635604398
+    ]
+   },
+   {
+    "pair": "ovisocr3 - mineru25pro",
+    "delta": 0.952716304382065,
+    "ci95": [
+     0.4169853879925466,
+     1.51193177755373
+    ],
+    "p_boot": 0.0,
+    "p_holm": 0.0,
+    "simul95": [
+     0.18489800958667224,
+     1.7205345991774577
+    ]
+   },
+   {
+    "pair": "ovisocr3 - glmocr",
+    "delta": 1.1337765129875947,
+    "ci95": [
+     0.6157447254007569,
+     1.6666868246963238
+    ],
+    "p_boot": 0.0,
+    "p_holm": 0.0,
+    "simul95": [
+     0.38353230683112105,
+     1.8840207191440683
+    ]
+   },
+   {
+    "pair": "ovisocr2 - paddleocrvl16",
+    "delta": 0.49566086390724706,
+    "ci95": [
+     0.01594553559166805,
+     0.9758506277883222
+    ],
+    "p_boot": 0.042,
+    "p_holm": 0.29400000000000004,
+    "simul95": [
+     -0.21277385237212776,
+     1.204095580186622
+    ]
+   },
+   {
+    "pair": "ovisocr2 - wevisdoc",
+    "delta": 0.7798399891044312,
+    "ci95": [
+     0.2547182052756078,
+     1.349524472364747
+    ],
+    "p_boot": 0.005,
+    "p_holm": 0.05,
+    "simul95": [
+     -0.004259942592822252,
+     1.5639399208016846
+    ]
+   },
+   {
+    "pair": "ovisocr2 - mineru25pro",
+    "delta": 0.8665359183213042,
+    "ci95": [
+     0.3532146746801882,
+     1.397415452500778
+    ],
+    "p_boot": 0.002,
+    "p_holm": 0.024,
+    "simul95": [
+     0.10951214437680878,
+     1.6235596922657995
+    ]
+   },
+   {
+    "pair": "ovisocr2 - glmocr",
+    "delta": 1.047596126926834,
+    "ci95": [
+     0.5553518069692014,
+     1.5618050048959862
+    ],
+    "p_boot": 0.0,
+    "p_holm": 0.0,
+    "simul95": [
+     0.3089438555789321,
+     1.7862483982747357
+    ]
+   },
+   {
+    "pair": "paddleocrvl16 - wevisdoc",
+    "delta": 0.28417912519718413,
+    "ci95": [
+     -0.3040404727263727,
+     0.8989040217108405
+    ],
+    "p_boot": 0.349,
+    "p_holm": 1.0,
+    "simul95": [
+     -0.5927911594923437,
+     1.1611494098867121
+    ]
+   },
+   {
+    "pair": "paddleocrvl16 - mineru25pro",
+    "delta": 0.3708750544140571,
+    "ci95": [
+     -0.17932608033703587,
+     0.9389257449196866
+    ],
+    "p_boot": 0.181,
+    "p_holm": 1.0,
+    "simul95": [
+     -0.4378923104828081,
+     1.1796424193109223
+    ]
+   },
+   {
+    "pair": "paddleocrvl16 - glmocr",
+    "delta": 0.5519352630195868,
+    "ci95": [
+     0.10724177088043128,
+     1.050701231204378
+    ],
+    "p_boot": 0.017,
+    "p_holm": 0.136,
+    "simul95": [
+     -0.1506844493919799,
+     1.2545549754311536
+    ]
+   },
+   {
+    "pair": "wevisdoc - mineru25pro",
+    "delta": 0.08669592921687297,
+    "ci95": [
+     -0.37162601877899315,
+     0.5166751080761648
+    ],
+    "p_boot": 0.707,
+    "p_holm": 1.0,
+    "simul95": [
+     -0.565450433473637,
+     0.7388422919073829
+    ]
+   },
+   {
+    "pair": "wevisdoc - glmocr",
+    "delta": 0.2677561378224027,
+    "ci95": [
+     -0.3509219376063097,
+     0.8798209409658995
+    ],
+    "p_boot": 0.405,
+    "p_holm": 1.0,
+    "simul95": [
+     -0.6261448200812274,
+     1.1616570957260328
+    ]
+   },
+   {
+    "pair": "mineru25pro - glmocr",
+    "delta": 0.18106020860552974,
+    "ci95": [
+     -0.4037646201000353,
+     0.7877324341000043
+    ],
+    "p_boot": 0.533,
+    "p_holm": 1.0,
+    "simul95": [
+     -0.6719657596895411,
+     1.0340861769006007
+    ]
+   }
+  ]
+ },
+ "subsets": {
+  "data_source=book": {
+   "n": 276,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "paddleocrvl16",
+    "mineru25pro",
+    "ovisocr3",
+    "ovisocr2",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.7142857142857143,
+   "tau_ci95": [
+    0.42857142857142855,
+    0.9285714285714286
+   ],
+   "p_top1": {
+    "ovisocr3": 0.23,
+    "ovisocr2": 0.187,
+    "paddleocrvl16": 0.3275,
+    "mineru25pro": 0.2455,
+    "glmocr": 0.01
+   }
+  },
+  "language=english": {
+   "n": 755,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "paddleocrvl16",
+    "ovisocr2",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.9285714285714286,
+   "tau_ci95": [
+    0.7142857142857143,
+    1.0
+   ],
+   "p_top1": {
+    "ovisocr3": 0.637,
+    "ovisocr2": 0.14,
+    "paddleocrvl16": 0.218,
+    "mineru25pro": 0.005
+   }
+  },
+  "layout=single_column": {
+   "n": 887,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 1.0,
+   "tau_ci95": [
+    0.7142857142857143,
+    1.0
+   ],
+   "p_top1": {
+    "ovisocr3": 0.7205,
+    "ovisocr2": 0.199,
+    "paddleocrvl16": 0.076,
+    "mineru25pro": 0.004,
+    "glmocr": 0.0005
+   }
+  },
+  "subset=equation_hard": {
+   "n": 100,
+   "components": [
+    "text",
+    "formula"
+   ],
+   "order": [
+    "xiaomi_e2e",
+    "mineru25pro",
+    "wevisdoc",
+    "ovisocr3",
+    "ovisocr2",
+    "glmocr",
+    "paddleocrvl16",
+    "lightonocr2"
+   ],
+   "tau": 0.0,
+   "tau_ci95": [
+    -0.14285714285714285,
+    0.42857142857142855
+   ],
+   "p_top1": {
+    "ovisocr3": 0.06,
+    "ovisocr2": 0.041,
+    "mineru25pro": 0.164,
+    "wevisdoc": 0.365,
+    "xiaomi_e2e": 0.37
+   }
+  },
+  "data_source=academic_literature": {
+   "n": 215,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "paddleocrvl16",
+    "mineru25pro",
+    "ovisocr2",
+    "xiaomi_e2e",
+    "glmocr",
+    "wevisdoc",
+    "lightonocr2"
+   ],
+   "tau": 0.7142857142857143,
+   "tau_ci95": [
+    0.35714285714285715,
+    0.8571428571428571
+   ],
+   "p_top1": {
+    "ovisocr3": 0.3885,
+    "ovisocr2": 0.0605,
+    "paddleocrvl16": 0.365,
+    "mineru25pro": 0.1795,
+    "xiaomi_e2e": 0.0065
+   }
+  },
+  "language=simplified_chinese": {
+   "n": 765,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 1.0,
+   "tau_ci95": [
+    0.42857142857142855,
+    1.0
+   ],
+   "p_top1": {
+    "ovisocr3": 0.58,
+    "ovisocr2": 0.2905,
+    "paddleocrvl16": 0.0595,
+    "mineru25pro": 0.0285,
+    "glmocr": 0.0305,
+    "wevisdoc": 0.011
+   }
+  },
+  "data_source=note": {
+   "n": 118,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "paddleocrvl16",
+    "ovisocr3",
+    "glmocr",
+    "wevisdoc",
+    "ovisocr2",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.5714285714285714,
+   "tau_ci95": [
+    0.07142857142857142,
+    0.7142857142857143
+   ],
+   "p_top1": {
+    "ovisocr3": 0.08,
+    "ovisocr2": 0.003,
+    "paddleocrvl16": 0.7985,
+    "mineru25pro": 0.011,
+    "glmocr": 0.04,
+    "wevisdoc": 0.027,
+    "xiaomi_e2e": 0.0405
+   }
+  },
+  "data_source=PPT2PDF": {
+   "n": 253,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr2",
+    "ovisocr3",
+    "paddleocrvl16",
+    "glmocr",
+    "mineru25pro",
+    "lightonocr2",
+    "xiaomi_e2e",
+    "wevisdoc"
+   ],
+   "tau": 0.6428571428571429,
+   "tau_ci95": [
+    0.2857142857142857,
+    0.8571428571428571
+   ],
+   "p_top1": {
+    "ovisocr3": 0.1595,
+    "ovisocr2": 0.8135,
+    "glmocr": 0.027
+   }
+  },
+  "layout=other_layout": {
+   "n": 372,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 1.0,
+   "tau_ci95": [
+    0.7142857142857143,
+    1.0
+   ],
+   "p_top1": {
+    "ovisocr3": 0.8075,
+    "ovisocr2": 0.1925
+   }
+  },
+  "data_source=colorful_textbook": {
+   "n": 159,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "wevisdoc",
+    "ovisocr2",
+    "mineru25pro",
+    "paddleocrvl16",
+    "glmocr",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ],
+   "tau": 0.5714285714285714,
+   "tau_ci95": [
+    0.35714285714285715,
+    0.7857142857142857
+   ],
+   "p_top1": {
+    "ovisocr3": 0.7885,
+    "ovisocr2": 0.1605,
+    "mineru25pro": 0.0045,
+    "wevisdoc": 0.0465
+   }
+  },
+  "layout=double_column": {
+   "n": 184,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "paddleocrvl16",
+    "ovisocr2",
+    "mineru25pro",
+    "ovisocr3",
+    "glmocr",
+    "wevisdoc",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ],
+   "tau": 0.6428571428571429,
+   "tau_ci95": [
+    0.2857142857142857,
+    0.7857142857142857
+   ],
+   "p_top1": {
+    "ovisocr3": 0.147,
+    "ovisocr2": 0.2475,
+    "paddleocrvl16": 0.3915,
+    "mineru25pro": 0.181,
+    "glmocr": 0.027,
+    "wevisdoc": 0.006
+   }
+  },
+  "special_issue=colorful_backgroud": {
+   "n": 266,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr2",
+    "ovisocr3",
+    "glmocr",
+    "wevisdoc",
+    "paddleocrvl16",
+    "mineru25pro",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ],
+   "tau": 0.5714285714285714,
+   "tau_ci95": [
+    0.21428571428571427,
+    0.7160714285714188
+   ],
+   "p_top1": {
+    "ovisocr3": 0.2035,
+    "ovisocr2": 0.4125,
+    "paddleocrvl16": 0.001,
+    "mineru25pro": 0.023,
+    "glmocr": 0.249,
+    "wevisdoc": 0.111
+   }
+  },
+  "layout=1andmore_column": {
+   "n": 155,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "wevisdoc",
+    "glmocr",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.7857142857142857,
+   "tau_ci95": [
+    0.42857142857142855,
+    0.9285714285714286
+   ],
+   "p_top1": {
+    "ovisocr3": 0.4545,
+    "ovisocr2": 0.181,
+    "paddleocrvl16": 0.298,
+    "mineru25pro": 0.021,
+    "glmocr": 0.002,
+    "wevisdoc": 0.0435
+   }
+  },
+  "subset=layout_hard": {
+   "n": 99,
+   "components": [
+    "text",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "xiaomi_e2e",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "lightonocr2"
+   ],
+   "tau": 0.7857142857142857,
+   "tau_ci95": [
+    0.5,
+    0.8571428571428571
+   ],
+   "p_top1": {
+    "ovisocr3": 0.922,
+    "ovisocr2": 0.0755,
+    "paddleocrvl16": 0.001,
+    "xiaomi_e2e": 0.0015
+   }
+  },
+  "data_source=magazine": {
+   "n": 149,
+   "components": [
+    "text"
+   ],
+   "order": [
+    "ovisocr2",
+    "wevisdoc",
+    "ovisocr3",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "glmocr",
+    "paddleocrvl16",
+    "lightonocr2"
+   ],
+   "tau": 0.35714285714285715,
+   "tau_ci95": [
+    0.14285714285714285,
+    0.5
+   ],
+   "p_top1": {
+    "ovisocr2": 0.929,
+    "mineru25pro": 0.0415,
+    "wevisdoc": 0.0295
+   }
+  },
+  "language=en_ch_mixed": {
+   "n": 116,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "ovisocr2",
+    "ovisocr3",
+    "wevisdoc",
+    "glmocr",
+    "paddleocrvl16",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.5714285714285714,
+   "tau_ci95": [
+    0.14285714285714285,
+    0.7142857142857143
+   ],
+   "p_top1": {
+    "ovisocr3": 0.395,
+    "ovisocr2": 0.1105,
+    "paddleocrvl16": 0.0025,
+    "glmocr": 0.291,
+    "wevisdoc": 0.201
+   }
+  },
+  "layout=three_column": {
+   "n": 53,
+   "components": [
+    "text"
+   ],
+   "order": [
+    "glmocr",
+    "mineru25pro",
+    "paddleocrvl16",
+    "ovisocr2",
+    "wevisdoc",
+    "ovisocr3",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ],
+   "tau": 0.14285714285714285,
+   "tau_ci95": [
+    -0.14285714285714285,
+    0.5
+   ],
+   "p_top1": {
+    "ovisocr2": 0.1945,
+    "paddleocrvl16": 0.0475,
+    "mineru25pro": 0.3475,
+    "glmocr": 0.404,
+    "wevisdoc": 0.0065
+   }
+  },
+  "data_source=exam_paper": {
+   "n": 193,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr2",
+    "ovisocr3",
+    "glmocr",
+    "wevisdoc",
+    "mineru25pro",
+    "paddleocrvl16",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ],
+   "tau": 0.5,
+   "tau_ci95": [
+    0.35714285714285715,
+    0.7142857142857143
+   ],
+   "p_top1": {
+    "ovisocr3": 0.03,
+    "ovisocr2": 0.965,
+    "wevisdoc": 0.005
+   }
+  },
+  "data_source=research_report": {
+   "n": 132,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "wevisdoc",
+    "glmocr",
+    "paddleocrvl16",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.6428571428571429,
+   "tau_ci95": [
+    0.5,
+    0.9285714285714286
+   ],
+   "p_top1": {
+    "ovisocr3": 0.5535,
+    "ovisocr2": 0.4305,
+    "mineru25pro": 0.0005,
+    "glmocr": 0.006,
+    "wevisdoc": 0.0095
+   }
+  },
+  "subset=table_hard": {
+   "n": 97,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "ovisocr3",
+    "paddleocrvl16",
+    "ovisocr2",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.9285714285714286,
+   "tau_ci95": [
+    0.7142857142857143,
+    1.0
+   ],
+   "p_top1": {
+    "ovisocr3": 0.5635,
+    "ovisocr2": 0.157,
+    "paddleocrvl16": 0.2795
+   }
+  },
+  "special_issue=watermark": {
+   "n": 73,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "wevisdoc",
+    "glmocr",
+    "paddleocrvl16",
+    "mineru25pro",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ],
+   "tau": 0.5714285714285714,
+   "tau_ci95": [
+    0.2857142857142857,
+    0.6428571428571429
+   ],
+   "p_top1": {
+    "ovisocr3": 0.3225,
+    "ovisocr2": 0.4125,
+    "mineru25pro": 0.0005,
+    "glmocr": 0.0215,
+    "wevisdoc": 0.243
+   }
+  },
+  "subset=v1.5": {
+   "n": 1355,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "glmocr",
+    "mineru25pro",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.9285714285714286,
+   "tau_ci95": [
+    0.6428571428571429,
+    1.0
+   ],
+   "p_top1": {
+    "ovisocr3": 0.467,
+    "ovisocr2": 0.471,
+    "paddleocrvl16": 0.0565,
+    "mineru25pro": 0.0005,
+    "glmocr": 0.005
+   }
+  },
+  "special_issue=table_fewer_line": {
+   "n": 128,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "mineru25pro",
+    "ovisocr2",
+    "wevisdoc",
+    "ovisocr3",
+    "paddleocrvl16",
+    "glmocr",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.5,
+   "tau_ci95": [
+    0.21428571428571427,
+    0.7142857142857143
+   ],
+   "p_top1": {
+    "ovisocr3": 0.0455,
+    "ovisocr2": 0.362,
+    "paddleocrvl16": 0.06,
+    "mineru25pro": 0.487,
+    "glmocr": 0.021,
+    "wevisdoc": 0.0245
+   }
+  },
+  "special_issue=table_horizontal": {
+   "n": 332,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 1.0,
+   "tau_ci95": [
+    0.5,
+    1.0
+   ],
+   "p_top1": {
+    "ovisocr3": 0.4255,
+    "ovisocr2": 0.3645,
+    "paddleocrvl16": 0.0645,
+    "mineru25pro": 0.1295,
+    "glmocr": 0.012,
+    "wevisdoc": 0.004
+   }
+  },
+  "special_issue=table_full_line": {
+   "n": 160,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ],
+   "tau": 0.9285714285714286,
+   "tau_ci95": [
+    0.6428571428571429,
+    0.9285714285714286
+   ],
+   "p_top1": {
+    "ovisocr3": 0.501,
+    "ovisocr2": 0.496,
+    "mineru25pro": 0.003
+   }
+  },
+  "special_issue=table_span": {
+   "n": 111,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "ovisocr2",
+    "mineru25pro",
+    "glmocr",
+    "paddleocrvl16",
+    "ovisocr3",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.5714285714285714,
+   "tau_ci95": [
+    0.35714285714285715,
+    0.7857142857142857
+   ],
+   "p_top1": {
+    "ovisocr2": 0.6565,
+    "paddleocrvl16": 0.001,
+    "mineru25pro": 0.3395,
+    "glmocr": 0.002,
+    "wevisdoc": 0.001
+   }
+  },
+  "special_issue=fuzzy_scan": {
+   "n": 30,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "ovisocr3",
+    "ovisocr2",
+    "glmocr",
+    "mineru25pro",
+    "paddleocrvl16",
+    "lightonocr2",
+    "wevisdoc",
+    "xiaomi_e2e"
+   ],
+   "tau": 0.6428571428571429,
+   "tau_ci95": [
+    0.35714285714285715,
+    0.7857142857142857
+   ],
+   "p_top1": {
+    "ovisocr3": 0.5945,
+    "ovisocr2": 0.327,
+    "mineru25pro": 0.0075,
+    "glmocr": 0.0135,
+    "wevisdoc": 0.0575
+   }
+  },
+  "special_issue=None": {
+   "n": 515,
+   "components": [
+    "text",
+    "formula"
+   ],
+   "order": [
+    "ovisocr2",
+    "ovisocr3",
+    "mineru25pro",
+    "paddleocrvl16",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.8571428571428571,
+   "tau_ci95": [
+    0.5714285714285714,
+    1.0
+   ],
+   "p_top1": {
+    "ovisocr3": 0.3595,
+    "ovisocr2": 0.5895,
+    "paddleocrvl16": 0.0085,
+    "mineru25pro": 0.037,
+    "glmocr": 0.0055
+   }
+  },
+  "special_issue=table_with_formula": {
+   "n": 55,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "ovisocr2",
+    "paddleocrvl16",
+    "ovisocr3",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.8571428571428571,
+   "tau_ci95": [
+    0.42857142857142855,
+    0.9285714285714286
+   ],
+   "p_top1": {
+    "ovisocr3": 0.1415,
+    "ovisocr2": 0.515,
+    "paddleocrvl16": 0.3255,
+    "mineru25pro": 0.009,
+    "glmocr": 0.009
+   }
+  },
+  "special_issue=table_omission_line": {
+   "n": 44,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "ovisocr2",
+    "ovisocr3",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.9285714285714286,
+   "tau_ci95": [
+    0.35714285714285715,
+    1.0
+   ],
+   "p_top1": {
+    "ovisocr3": 0.4385,
+    "ovisocr2": 0.5095,
+    "paddleocrvl16": 0.0095,
+    "mineru25pro": 0.013,
+    "glmocr": 0.007,
+    "wevisdoc": 0.021,
+    "xiaomi_e2e": 0.0015
+   }
+  },
+  "data_source=newspaper": {
+   "n": 151,
+   "components": [
+    "text",
+    "table"
+   ],
+   "order": [
+    "ovisocr2",
+    "ovisocr3",
+    "paddleocrvl16",
+    "glmocr",
+    "mineru25pro",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ],
+   "tau": 0.8571428571428571,
+   "tau_ci95": [
+    0.5,
+    0.9285714285714286
+   ],
+   "p_top1": {
+    "ovisocr3": 0.1495,
+    "ovisocr2": 0.723,
+    "paddleocrvl16": 0.0345,
+    "mineru25pro": 0.067,
+    "glmocr": 0.0255,
+    "wevisdoc": 0.0005
+   }
+  }
+ },
+ "repeats": {
+  "ovisocr3:ovisocr3_r2": {
+   "overall_a": 96.63061487527881,
+   "overall_b": 96.64120003547573,
+   "delta": -0.010585160196924903,
+   "ci95": [
+    -0.10964792319896048,
+    0.05913518766637533
+   ]
+  },
+  "glmocr:glmocr_r2": {
+   "overall_a": 95.51709654631935,
+   "overall_b": 95.51709678845502,
+   "delta": -2.4213566973685374e-07,
+   "ci95": [
+    -0.017255877115672648,
+    0.017775515796819595
+   ]
+  }
+ },
+ "extra": {
+  "xiaomi_2stage": {
+   "overall": 96.2264150943646,
+   "ci95": [
+    95.61367898914799,
+    96.75651411318509
+   ],
+   "text_edit": 0.033670644330586086,
+   "table_teds": 94.78202111390527,
+   "formula_cdm": 97.26428860224713
+  },
+  "hunyuanocr15": {
+   "overall": 95.32314152635338,
+   "ci95": [
+    94.51507523320775,
+    96.02571284358615
+   ],
+   "text_edit": 0.034709245873380645,
+   "table_teds": 95.39104351812624,
+   "formula_cdm": 94.04930564827201
+  }
+ },
+ "common8": {
+  "excluded_pages": 163,
+  "overall": {
+   "ovisocr3": 96.8194514630902,
+   "ovisocr2": 96.64036308528267,
+   "paddleocrvl16": 96.30140317061135,
+   "mineru25pro": 95.88754109195719,
+   "glmocr": 95.79067636089155,
+   "wevisdoc": 96.00971636563834,
+   "xiaomi_e2e": 92.06071896262289,
+   "lightonocr2": 91.46703891084583
+  }
+ }
+}

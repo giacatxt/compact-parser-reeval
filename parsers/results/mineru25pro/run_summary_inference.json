@@ -1,0 +1,20 @@
+{
+ "name": "mineru25pro",
+ "pages": 1651,
+ "errors": 0,
+ "wall_sec": 972.4772865772247,
+ "pages_per_sec": 1.6977260269090033,
+ "concurrency": 64,
+ "error_samples": [],
+ "args": {
+  "kind": "mineru",
+  "name": "mineru25pro",
+  "port": 18001,
+  "images": "$HOME/work/parsers/data/images",
+  "out": "preds/mineru25pro",
+  "concurrency": 64,
+  "workers": 8,
+  "limit": 0,
+  "shard": "0/1"
+ }
+}

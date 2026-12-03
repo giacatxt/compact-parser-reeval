@@ -1,0 +1,231 @@
+arxiv_id,title,query,decision,reason
+2410.05721,Mero Nagarikta: Advanced Nepali Citizenship Data Extractor with Deep Learning-Powered Text Detection and OCR,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2410.13305,Reference-Based Post-OCR Processing with LLM for Precise Diacritic Text in Historical Document Recognition,Q2,exclude (title/abstract),"post-OCR correction or post-processing, not a page parser"
+2410.21169,"Document Parsing Unveiled: Techniques, Challenges, and Prospects for Structured Information Extraction","Q1,Q5",exclude (title/abstract),"survey (related work), not a parser"
+2411.05254,Hierarchical Visual Feature Aggregation for OCR-Free Document Understanding,Q2,exclude (title/abstract),"OCR-free document understanding (VQA), not a parser"
+2412.02210,CC-OCR: A Comprehensive and Challenging OCR Benchmark for Evaluating Large Multimodal Models in Literacy,"Q1,Q2,Q5",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2412.02592,OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation,Q2,exclude (title/abstract),downstream retrieval/QA/RAG application
+2412.07626,OmniDocBench: Benchmarking Diverse PDF Document Parsing with Comprehensive Annotations,"Q1,Q3,Q5",exclude (title/abstract),"benchmark (OmniDocBench), not a parser"
+2412.19840,ERPA: Efficient RPA Model Integrating OCR and LLMs for Intelligent Document Processing,Q2,exclude (title/abstract),information-extraction or domain application
+2501.11623,Early evidence of how LLMs outperform traditional systems on OCR/HTR tasks for historical records,Q2,exclude (title/abstract),out of scope (not a page-image-to-markup parser)
+2501.15558,Ocean-OCR: Towards General OCR Application via a Vision-Language Model,Q2,exclude (full text),Ocean-OCR (3B) reports no OmniDocBench/robustness-benchmark overall (iii)
+2502.01205,OCR Error Post-Correction with LLMs in Historical Documents: No Free Lunches,Q2,exclude (title/abstract),"post-OCR correction or post-processing, not a page parser"
+2502.13923,Qwen2.5-VL Technical Report,"Q1,Q5",exclude (title/abstract),"general-purpose VLM (Qwen2.5-VL), not a document parser"
+2502.14949,KITAB-Bench: A Comprehensive Multi-Domain Benchmark for Arabic OCR and Document Understanding,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2502.16781,Evaluating Robustness of LLMs in Question Answering on Multilingual Noisy OCR Data,Q2,exclude (title/abstract),downstream retrieval/QA/RAG application
+2503.08452,KAP: MLLM-assisted OCR Text Enhancement for Hybrid Retrieval in Chinese Non-Narrative Documents,Q2,exclude (title/abstract),downstream retrieval/QA/RAG application
+2503.23667,Context-Independent OCR with Multimodal LLMs: Effects of Image Resolution and Visual Complexity,Q2,exclude (title/abstract),"evaluation study of MLLM OCR, not a parser"
+2504.00414,"Multimodal LLMs for OCR, OCR Post-Correction, and Named Entity Recognition in Historical Documents",Q2,exclude (title/abstract),"post-OCR correction or post-processing, not a page parser"
+2504.02971,QID: Efficient Query-Informed ViTs in Data-Scarce Regimes for OCR-free Visual Document Understanding,Q2,exclude (title/abstract),"OCR-free document understanding (VQA), not a parser"
+2504.03621,PILOT: A Promptable Interleaved Layout-aware OCR Transformer,Q2,exclude (full text),"PILOT (155M) evaluated on IAM/RIMES/SROIE/MAURDOR, not on the required benchmarks (iii)"
+2504.13945,Evaluating Menu OCR and Translation: A Benchmark for Aligning Human and Automated Evaluations in Large Vision-Language Models,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2505.00746,Entropy Heat-Mapping: Localizing GPT-Based OCR Errors with Sliding-Window Shannon Analysis,Q2,exclude (title/abstract),"error-localization analysis, not a parser"
+2505.01530,Automated Parsing of Engineering Drawings for Structured Information Extraction Using a Fine-tuned Document Understanding Transformer,Q1,exclude (title/abstract),information-extraction or domain application
+2505.04846,HiPerRAG: High-Performance Retrieval Augmented Generation for Scientific Insights,Q5,exclude (title/abstract),downstream retrieval/QA/RAG application
+2505.05446,Adaptive Markup Language Generation for Contextually-Grounded Visual Document Understanding,Q5,exclude (title/abstract),"markup generation for document understanding (VQA), not a page parser"
+2505.05666,Lost in OCR Translation? Vision-Based Approaches to Robust Document Retrieval,Q2,exclude (title/abstract),downstream retrieval/QA/RAG application
+2505.11177,Low-Resource Language Processing: An OCR-Driven Summarization and Translation Pipeline,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2505.20429,PreP-OCR: A Complete Pipeline for Document Image Restoration and Enhanced OCR Accuracy,Q2,exclude (title/abstract),"image restoration pipeline for OCR, not a page parser"
+2505.24600,SARD: A Large-Scale Synthetic Arabic OCR Dataset for Book-Style Text Recognition,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2505.24676,Predicting the Past: Estimating Historical Appraisals with OCR and Machine Learning,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2506.02295,QARI-OCR: High-Fidelity Arabic Text Recognition through Multimodal Large Language Model Adaptation,Q2,exclude (title/abstract),Arabic text-recognition MLLM without page-level structured-markup evaluation
+2506.03197,Infinity Parser: Layout Aware Reinforcement Learning for Scanned Document Parsing,"Q1,Q5",exclude (full text),Infinity-Parser is 7B (Qwen2.5-VL-7B) (ii)
+2506.06761,The OCR Quest for Generalization: Learning to recognize low-resource alphabets with model editing,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2506.11156,Digitization of Document and Information Extraction using OCR,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2506.12093,Intelligent Automation for FDI Facilitation: Optimizing Tariff Exemption Processes with OCR And Large Language Models,Q2,exclude (title/abstract),information-extraction or domain application
+2506.16407,Robustness Evaluation of OCR-based Visual Document Understanding under Multi-Modal Adversarial Attacks,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2506.20168,Seeing is Believing? Mitigating OCR Hallucinations in Multimodal Large Language Models,Q2,exclude (title/abstract),"OCR hallucination mitigation in general MLLMs, not a parser"
+2506.20844,The Next Phase of Scientific Fact-Checking: Advanced Evidence Retrieval from Complex Structured Academic Papers,Q5,exclude (title/abstract),downstream retrieval/QA/RAG application
+2507.05595,PaddleOCR 3.0 Technical Report,"Q1,Q5",exclude (full text),PaddleOCR 3.0 is a multi-model toolkit (i)
+2507.06761,Finetuning Vision-Language Models as OCR Systems for Low-Resource Languages: A Case Study of Manchu,Q2,exclude (title/abstract),"language-specific line OCR (Manchu), not a page parser"
+2507.07029,Design and Implementation of an OCR-Powered Pipeline for Table Extraction from Invoices,Q2,exclude (title/abstract),table-only component
+2507.08309,Improving MLLM's Document Image Machine Translation via Synchronously Self-reviewing Its OCR Proficiency,Q2,exclude (title/abstract),"document image translation, not a parser"
+2507.15085,OCRGenBench: A Comprehensive Benchmark for Evaluating OCR Generative Capabilities,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2507.18264,Zero-shot OCR Accuracy of Low-Resourced Languages: A Comparative Analysis on Sinhala and Tamil,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2508.08537,Training Kindai OCR with parallel textline images and self-attention feature distance-based loss,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2508.10356,Improving OCR for Historical Texts of Multiple Languages,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2508.13238,DianJin-OCR-R1: Enhancing OCR Capabilities via a Reasoning-and-Tool Interleaved Vision-Language Model,"Q1,Q2,Q3,Q5",exclude (full text),"DianJin-OCR-R1 evaluates only OmniDocBench table/formula subsets, no page-level overall (iii)"
+2508.14557,Improving OCR using internal document redundancy,Q2,exclude (title/abstract),"OCR improvement via document redundancy (text OCR), not a page parser"
+2508.21693,Why Stop at Words? Unveiling the Bigger Picture through Line-Level OCR,Q2,exclude (title/abstract),"line-level text recognition, not a page parser"
+2509.09731,Benchmarking Vision-Language Models on Chinese Ancient Documents: From OCR to Knowledge Reasoning,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2509.13236,Layout-Aware OCR for Black Digital Archives with Unsupervised Evaluation,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2509.18174,Baseer: A Vision-Language Model for Arabic Document-to-Markdown OCR,Q2,exclude (full text),Baseer (Arabic) reports no OmniDocBench/robustness overall (iii)
+2509.19345,SCORE: A Semantic Evaluation Framework for Generative Document Parsing,Q1,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2509.19760,Logics-Parsing Technical Report,"Q1,Q5",exclude (full text),Logics-Parsing is built on Qwen2.5-VL-7B (ii)
+2509.22186,MinerU2.5: A Decoupled Vision-Language Model for Efficient High-Resolution Document Parsing,"Q1,Q5",include,MinerU2.5; 1.2B decoupled VLM; OmniDocBench v1.5 overall 90.67
+2510.04003,Enhancing OCR for Sino-Vietnamese Language Processing via Fine-tuned PaddleOCRv5,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2510.06743,Evaluating LLMs for Historical Document OCR: A Methodological Framework for Digital Humanities,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2510.10138,Hybrid OCR-LLM Framework for Enterprise-Scale Document Information Extraction Under Copy-heavy Task,Q2,exclude (title/abstract),information-extraction or domain application
+2510.14528,PaddleOCR-VL: Boosting Multilingual Document Parsing via a 0.9B Ultra-Compact Vision-Language Model,"Q1,Q5",include,PaddleOCR-VL; 0.9B recognizer + PP-DocLayoutV2; OmniDocBench v1.5 overall
+2510.15349,Infinity Parser: Layout Aware Reinforcement Learning for Scanned Document Parsing,"Q1,Q3,Q5",exclude (full text),duplicate of 2506.03197 (arXiv comment says it was uploaded by mistake as a new article); full text unavailable
+2510.18234,DeepSeek-OCR: Contexts Optical Compression,Q3,include,DeepSeek-OCR; 3B-MoE decoder (570M active) + 380M encoder; OmniDocBench (v1.0) overall edit distance only (borderline for criterion iii)
+2510.19817,olmOCR 2: Unit Test Rewards for Document OCR,Q2,exclude (full text),olmOCR 2 is 7B (ii)
+2510.21774,OCR-Quality: A Human-Annotated Dataset for OCR Quality Assessment,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2510.23066,Multi-Stage Field Extraction of Financial Documents with OCR and Compact Vision-Language Models,Q2,exclude (title/abstract),information-extraction or domain application
+2511.04161,Seeing Straight: Document Orientation Detection for Efficient OCR,Q2,exclude (title/abstract),layout/reading-order component
+2511.04699,Cross-Lingual SynthDocs: A Large-Scale Synthetic Corpus for Any to Arabic OCR and Document Understanding,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2511.05547,Automated Invoice Data Extraction: Using LLM and OCR,Q2,exclude (title/abstract),information-extraction or domain application
+2511.10390,MonkeyOCR v1.5 Technical Report: Unlocking Robust Document Parsing for Complex Patterns,"Q1,Q3,Q5",exclude (full text),MonkeyOCR v1.5 reports OmniDocBench v1.5 overall 93.01 but does not state its parameter count (criterion ii)
+2511.13523,Compact Multimodal Language Models as Robust OCR Alternatives for Noisy Textual Clinical Reports,Q2,exclude (title/abstract),"evaluation of compact VLMs on clinical reports, not a new parser"
+2511.14998,FinCriticalED: A Visual Benchmark for Financial Fact-Level OCR,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2511.15744,AnonLFI 2.0: Extensible Architecture for PII Pseudonymization in CSIRTs with OCR and Technical Recognizers,Q2,exclude (title/abstract),"security/robustness study of OCR, not a parser"
+2511.15807,TopoReformer: Mitigating Adversarial Attacks Using Topological Purification in OCR Models,Q2,exclude (title/abstract),"security/robustness study of OCR, not a parser"
+2511.16417,"Pharos-ESG: A Framework for Multimodal Parsing, Contextual Narration, and Hierarchical Labeling of ESG Report",Q5,exclude (title/abstract),information-extraction or domain application
+2511.18272,Vision Token Masking Alone Cannot Prevent PHI Leakage in Medical Document OCR: A Systematic Evaluation,Q2,exclude (title/abstract),"security/robustness study of OCR, not a parser"
+2511.18434,DocPTBench: Benchmarking End-to-End Photographed Document Parsing and Translation,"Q3,Q5",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2511.20478,NVIDIA Nemotron Parse 1.1,"Q1,Q5",include,Nemotron Parse 1.1; 885M; OmniDocBench (v1.0 protocol of DeepSeek-OCR) overall edit (borderline for criterion iii)
+2512.01248,TRivia: Self-supervised Fine-tuning of Vision-Language Models for Table Recognition,"Q1,Q5",exclude (title/abstract),table-only component
+2512.02498,dots.ocr: Multilingual Document Layout Parsing in a Single Vision-Language Model,Q3,include,dots.ocr; 1.2B ViT + 1.7B LLM single VLM; OmniDocBench (v1.0) OverallEdit EN/ZH
+2512.04554,Counterfeit Answers: Adversarial Forgery against OCR-Free Document Visual Question Answering,Q2,exclude (title/abstract),"security/robustness study of OCR, not a parser"
+2512.10619,DOCR-Inspector: Fine-Grained and Automated Evaluation of Document Parsing with VLM,"Q1,Q5",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2512.18004,Seeing Justice Clearly: Handwritten Legal Document Translation with OCR and Vision-Language Models,Q2,exclude (title/abstract),"handwritten legal document translation, application"
+2512.21095,UniRec-0.1B: Unified Text and Formula Recognition with 0.1B Parameters,"Q1,Q5",exclude (title/abstract),"text+formula recognizer on crops, not a page parser"
+2512.23710,Enriching Historical Records: An OCR and AI-Driven Approach for Database Integration,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2601.01088,600k-ks-ocr: a large-scale synthetic dataset for optical character recognition in kashmiri script,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2601.07483,FocalOrder: Focal Preference Optimization for Reading Order Detection,Q3,exclude (title/abstract),layout/reading-order component
+2601.08834,Reading or Reasoning? Format Decoupled Reinforcement Learning for Document OCR,"Q2,Q3",exclude (full text),FD-RL reports OmniDocBench v1.5 overall 90.41 but parameter count not found in report (4B per OvisOCR3 Table 4); criterion ii UNVERIFIED
+2601.14251,LightOnOCR: A 1B End-to-End Multilingual Vision-Language Model for State-of-the-Art OCR,Q2,include,LightOnOCR-2; 1B end-to-end; OmniDocBench v1.0 (Table 6) and olmOCR-Bench
+2601.14490,GutenOCR: A Grounded Vision-Language Front-End for Documents,Q3,exclude (full text),"GutenOCR (3B/7B) reports OmniDocBench component subsets only, no overall (iii)"
+2601.14722,Typhoon OCR: Open Vision-Language Model For Thai Document Extraction,Q2,exclude (full text),"Typhoon OCR v1 (3B/7B, Thai) reports no OmniDocBench/robustness overall (iii)"
+2601.16113,synthocr-gen: A synthetic ocr dataset generator for low-resource languages- breaking the data barrier,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2601.20430,"Youtu-Parsing: Perception, Structuring and Recognition via High-Parallelism Decoding",Q3,include,Youtu-Parsing; 2.5B; OmniDocBench v1.5 (Table 3)
+2601.21639,OCRVerse: Towards Holistic OCR in End-to-End Vision-Language Models,Q2,include,OCRVerse; 4B end-to-end; OmniDocBench v1.5 overall 89.23
+2601.21957,PaddleOCR-VL-1.5: Towards a Multi-Task 0.9B VLM for Robust In-the-Wild Document Parsing,"Q3,Q4",include,PaddleOCR-VL-1.5; 0.9B; OmniDocBench v1.5 and Real5
+2602.03693,OCRTurk: A Comprehensive OCR Benchmark for Turkish,"Q1,Q2",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2602.05384,Dolphin-v2: Universal Document Parsing via Scalable Anchor Prompting,"Q1,Q3,Q5",include,Dolphin-v2; 3B (Qwen2.5-VL-3B); OmniDocBench v1.5 overall 89.78 in Table IV (text says 89.45)
+2602.06402,MeDocVL: A Visual Language Model for Medical Document Understanding and Parsing,"Q1,Q5",exclude (full text),MeDocVL (medical) reports no OmniDocBench/robustness overall (iii)
+2602.11960,Benchmarking Vision-Language Models for French PDF-to-Markdown Conversion,"Q1,Q5",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2602.12957,HSD: Training-Free Acceleration for Document Parsing Vision-Language Models with Hierarchical Speculative Decoding,"Q3,Q5",exclude (title/abstract),"inference-acceleration or compression method, not a parser"
+2602.16430,Designing Production-Scale OCR for India: Multilingual and Domain-Specific Systems,Q2,exclude (full text),Chitrapathak (Indic OCR) reports Indic benchmarks only (iii)
+2602.16872,DODO: Discrete OCR Diffusion Models,Q2,exclude (full text),"DODO (3B diffusion) reports English-subset edit distance only, no overall (iii)"
+2603.00122,"NovaLAD: A Fast, CPU-Optimized Document Extraction Pipeline for Generative AI and Data Intelligence","Q1,Q5",exclude (full text),NovaLAD is a multi-model CPU pipeline (i)
+2603.00884,From OCR to Analysis: Tracking Correction Provenance in Digital Humanities Pipelines,Q2,exclude (title/abstract),"post-OCR correction or post-processing, not a page parser"
+2603.01666,Beyond the Grid: Layout-Informed Multi-Vector Retrieval with Parsed Visual Document Representations,Q5,exclude (title/abstract),downstream retrieval/QA/RAG application
+2603.01840,FireRed-OCR Technical Report,"Q1,Q2,Q3,Q5",include,FireRed-OCR; 2B; OmniDocBench v1.5 overall 92.94
+2603.02789,OCR or Not? Rethinking Document Information Extraction in the MLLMs Era with Real-World Large-Scale Datasets,Q2,exclude (title/abstract),"information-extraction study, not a parser"
+2603.04205,Real5-OmniDocBench: A Full-Scale Physical Reconstruction Benchmark for Robust Document Parsing in the Wild,"Q1,Q3,Q4,Q5",exclude (title/abstract),"benchmark (Real5-OmniDocBench), not a parser"
+2603.10910,GLM-OCR Technical Report,"Q1,Q2,Q5",include,GLM-OCR; 0.9B + PP-DocLayoutV3; OmniDocBench v1.5
+2603.11044,LingDT-VL-OCR: Structure-Aware Document-Level Parsing with Fine-Grained Visual Reference,"Q1,Q2,Q3",exclude (full text),LingDT-VL-OCR: parameter count and own overall row not found in HTML full text (ii/iii UNVERIFIED)
+2603.13032,Multimodal OCR: Parse Anything from Documents,"Q1,Q2,Q5",exclude (full text),"dots.mocr (3B) reports OmniDocBench v1.5 edit metrics and Elo only, no overall score (iii)"
+2603.13398,Qianfan-OCR: A Unified End-to-End Model for Document Intelligence,"Q1,Q2,Q3,Q5",include,Qianfan-OCR; stated 4B (Qwen3-4B LLM; HunyuanOCR-1.5 lists 4.7B); OmniDocBench v1.5 overall 93.12
+2603.15206,Efficient Document Parsing via Parallel Token Prediction,"Q1,Q3,Q5",exclude (full text),"PTP is a decoding-acceleration method on Qwen2.5-VL-3B; reports edit distances, no overall (i/iii)"
+2603.15409,SEA-Vision: A Multilingual Benchmark for Comprehensive Document and Scene Text Understanding in Southeast Asia,Q5,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2603.16181,"KidsNanny: A Two-Stage Multimodal Content Moderation Pipeline Integrating Visual Classification, Object Detection, OCR, and Contextual Reasoning for Child Safety",Q2,exclude (title/abstract),"content moderation pipeline, out of scope"
+2603.22458,MinerU-Diffusion: Rethinking Document OCR as Inverse Rendering via Diffusion Decoding,"Q1,Q2,Q5",exclude (full text),"MinerU-Diffusion (2.5B) reports OmniDocBench v1.5 edit distances/subscores; no overall score found (iii, UNVERIFIED)"
+2603.23885,Towards Real-World Document Parsing via Realistic Scene Synthesis and Document-Aware Training,"Q3,Q5",include,DocHumming; 1B; OmniDocBench (v1.5) overall 93.75 and Wild-OmniDocBench 87.03
+2603.24326,Boosting Document Parsing Efficiency and Performance with Coarse-to-Fine Visual Processing,"Q1,Q5",include,PaddleOCR-VL coarse-to-fine report (VRFM + 0.9B recognizer); OmniDocBench v1.5; same system family as 2510.14528
+2603.25761,A Survey of OCR Evaluation Methods and Metrics and the Invisibility of Historical Documents,Q2,exclude (title/abstract),"survey of OCR evaluation, not a parser"
+2603.27365,Falcon Perception,Q3,include,Falcon OCR (300M) within the Falcon Perception report; OmniDocBench overall 88.64
+2603.28130,MDPBench: A Benchmark for Multilingual Document Parsing in Real-World Scenarios,Q4,exclude (title/abstract),"benchmark (MDPBench), not a parser"
+2604.00500,Evidence Units: Ontology-Grounded Document Organization for Parser-Independent Retrieval,Q3,exclude (title/abstract),downstream retrieval/QA/RAG application
+2604.02692,Parser-Oriented Structural Refinement for a Stable Layout Interface in Document Parsing,Q3,exclude (title/abstract),layout/reading-order component
+2604.04771,MinerU2.5-Pro: Pushing the Limits of Data-Centric Document Parsing at Scale,Q3,include,MinerU2.5-Pro; 1.2B; OmniDocBench v1.6 overall 95.69
+2604.06160,The Character Error Vector: Decomposable errors for page-level OCR evaluation,Q2,exclude (title/abstract),"OCR evaluation metric, not a parser"
+2604.08115,Revise: A Framework for Revising OCRed text in Practical Information Systems with Data Contamination Strategy,Q2,exclude (title/abstract),"post-OCR correction or post-processing, not a page parser"
+2604.08538,ParseBench: A Document Parsing Benchmark for AI Agents,"Q1,Q5",exclude (title/abstract),"benchmark (ParseBench), not a parser"
+2604.12352,MultiDocFusion: Hierarchical and Multimodal Chunking Pipeline for Enhanced RAG on Long Industrial Documents,"Q1,Q5",exclude (title/abstract),downstream retrieval/QA/RAG application
+2604.14314,DharmaOCR: Specialized Small Language Models for Structured OCR that outperform Open-Source and Commercial Baselines,Q2,exclude (full text),DharmaOCR (3B/7B) evaluated on its own benchmark only (iii)
+2604.15809,Aligning What Vision-Language Models See and Perceive with Adaptive Information Flow,"Q1,Q5",exclude (title/abstract),"general VLM method, not a document parser"
+2604.22754,HalalBench: A Multilingual OCR Benchmark for Food Packaging Ingredient Extraction,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2604.22880,TexOCR: Advancing Document OCR Models for Compilable Page-to-LaTeX Reconstruction,Q2,exclude (full text),"TexOCR (2B) evaluated on TexOCR-Bench, not on the required benchmarks (iii)"
+2604.25176,Benchmarking OCR Pipelines with Adaptive Enhancement for Multi-Domain Retail Bill Digitization,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2605.00392,RTPrune: Reading-Twice Inspired Token Pruning for Efficient DeepSeek-OCR Inference,Q3,exclude (title/abstract),"inference-acceleration or compression method, not a parser"
+2605.00911,When Good OCR Is Not Enough: Benchmarking OCR Robustness for Retrieval-Augmented Generation,Q2,exclude (title/abstract),downstream retrieval/QA/RAG application
+2605.03903,CC-OCR V2: Fine-Grained Attribution of LMM Failures in Real-World Visual Document Understanding,Q2,exclude (title/abstract),out of scope (not a page-image-to-markup parser)
+2605.07492,"How Far Is Document Parsing from Solved? PureDocBench: A Source-Traceable Benchmark across Clean, Degraded, and Real-World Settings","Q1,Q4,Q5",exclude (title/abstract),"benchmark (PureDocBench), not a parser"
+2605.09440,Key Coverage Matters: Semi-Structured Extraction of OCR Clinical Reports,Q2,exclude (title/abstract),information-extraction or domain application
+2605.18818,Operationalizing Document AI: A Microservice Architecture for OCR and LLM Pipelines in Production,Q2,exclude (title/abstract),out of scope (not a page-image-to-markup parser)
+2605.19866,Structured Layout Priors for Robust Out-of-Distribution Visual Document Understanding,Q3,exclude (title/abstract),"layout priors for document understanding, not a parser"
+2605.24973,MinerU-Popo: Universal Post-Processing Model for Structured Document Parsing,"Q1,Q5",exclude (title/abstract),"post-processing model, not a page parser"
+2605.27750,Reading or Guessing? Visual Grounding Failures of Vision-Language Models for OCR in Ancient Greek Editions,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2605.27978,ABot-OCR Technical Report,"Q2,Q3",include,ABot-OCR; 2B (Qwen3-VL-2B); OmniDocBench v1.5 92.81 / v1.6 93.30
+2606.01393,Dr. DocBench: A Comprehensive Benchmark for Expert-Level and Difficult Document Parsing,"Q1,Q5",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2606.03264,PaddleOCR-VL-1.6: Expanding the Frontier of Document Parsing with Under-Optimized Region Refinement and Progressive Post-Training,"Q3,Q5",include,PaddleOCR-VL-1.6; 0.9B; OmniDocBench v1.6 96.33
+2606.07401,RealDocBench: A Benchmark for Field-Level QA and Layout Understanding on Real-World Regulated Documents,"Q1,Q5",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2606.11977,ParseFixer: An Agentic Framework for Document Parsing via Selective Multimodal Correction,Q5,exclude (title/abstract),"agentic multi-model correction framework, not a single parser"
+2606.23050,Unlimited OCR Works,Q2,include,Unlimited-OCR; 3B-A0.5B; OmniDocBench v1.5 93.23 / v1.6 93.92
+2606.23144,Koshur Pixel: a large-scale synthetic ocr dataset for kashmiri,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2606.23344,RT-DocLayout: Real-Time End-to-End Document Layout Analysis with Reading Order in the Wild,Q1,exclude (title/abstract),layout/reading-order component
+2606.23524,Scaling State-Space Models from Lines to Paragraphs: An Ablation of Mamba-based OCR,Q2,exclude (title/abstract),"line/paragraph text recognition ablation, not a page parser"
+2606.24447,P-MTP: Efficient Document Parsing via Multi-Token Prediction with Progressive Depth Scaling,"Q1,Q5",exclude (full text),P-MTP is an acceleration method applied to existing parsers (i)
+2606.26041,How Robust is OCR-Reasoning? Evaluating OCR-Reasoning Robustness of Vision-Language Models under Visual Perturbations,Q2,exclude (title/abstract),"OCR reasoning robustness evaluation, not a parser"
+2606.29213,Can OCR-VLMs Read Devanagari? A Stress-Test Benchmark and Post-Correction Study,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2606.29378,Cross-Temporal Sinhala OCR: Page-Level Adaptation and Diachronic Analysis,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2607.01018,Reading Order Inference for Complex Document Layouts,Q3,exclude (title/abstract),layout/reading-order component
+2607.02956,MORE: A Multilingual Document Parsing Benchmark and Evaluation,"Q1,Q5",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2607.04884,HunyuanOCR-1.5: Making Lightweight OCR VLMs Faster and Better,"Q1,Q2,Q3,Q5",include,HunyuanOCR-1.5; 1B; OmniDocBench v1.6 94.74
+2607.07836,Infinity-Parser2 Technical Report,"Q1,Q5",include,"Infinity-Parser2-Flash (2B, Qwen3.5-2B) OmniDocBench v1.6 91.98; Pro variant (35B-A3B) out of scope"
+2607.08143,ICDAR 2026 HIPE-OCRepair Competition on LLM-Assisted OCR Post-Correction for Historical Documents,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2607.11562,MonkeyOCRv2: A Visual-Text Foundation Model for Document AI,"Q4,Q5",include,MonkeyOCRv2-Parsing; 0.6-0.7B; MDPBench 83.3 and OmniDocBench v1.6 91.57
+2607.13347,LLM-as-a-Judge Scores Are Unreliable Optimization Signals in Closed-Loop Table Recognition,Q3,exclude (title/abstract),table-only component
+2607.13639,OvisOCR2 Technical Report,"Q3,Q4",include,OvisOCR2; 0.8B; OmniDocBench v1.6
+2607.16203,DocOCR-Eval: A Correction-Based Framework for OCR Tool Selection Without Ground Truth,"Q1,Q2,Q5",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2607.18839,HPD-Parsing: Hierarchical Parallel Document Parsing,"Q1,Q5",include,HPD-Parsing; 1B; OmniDocBench v1.6 overall 94.91
+2607.20385,Persian Pixel: A large-scale synthetic OCR dataset for Persian language,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2607.22200,LayoutLite: Token-Level Implicit Layout Analysis for Efficient Document OCR,"Q2,Q3",exclude (full text),LayoutLite is a visual-token pruning method applied to FireRed-OCR / Logics-Parsing-V2 (i)
+2607.24077,When Low CER is Not Enough: An Analysis of Hallucinations in Vision-Language OCR Systems on Historical Uruguayan Documents,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2608.00536,DocPO: Advancing Document Policy Optimization via Tailored Step-Aware Rewards,Q3,exclude (full text),"DocPO is an RL reward method, not a released parser (i)"
+2608.03292,DocTrace: Towards Traceable Long Document VQA via Hierarchical Evidence Graph Reasoning,Q5,exclude (title/abstract),downstream retrieval/QA/RAG application
+2608.03884,BanglaWild: An In-the-Wild Bengali Scene Text Recognition Benchmark for OCR and Vision-Language Models,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2608.06146,PaDoc: Layout-Grounded Parallel Decoding for Document Parsing,Q3,include,PaDoc; 2.1B (Qwen3-VL-2B); OmniDocBench v1.6 overall 94.24
+2608.06758,Stockmark-Nemotron-3-Nano-Omni-JapanDocReader: Structured Document Parsing via Capability Injection and Forgetting Control,Q5,exclude (full text),Stockmark JapanDocReader is built on a 30B-A3B model (ii)
+2608.07636,Adversarial Attacks on Deep OCR Systems,Q2,exclude (title/abstract),"security/robustness study of OCR, not a parser"
+2608.07917,TongGuOCR: A Layout-Aware and Token-Augmented OCR MLLM for Chinese Historical Documents,Q2,exclude (full text),TongGuOCR (historical Chinese) reports no OmniDocBench/robustness overall (iii)
+2608.09842,From Diagnosis to Correction: Benchmarking and Improving Real-World Table Parsing,Q3,exclude (title/abstract),table-only component
+2608.12898,TeleOCR: Navigating Document Parsing Across Digital and Camera-Captured Documents,"Q1,Q3,Q4,Q5",include,"TeleOCR; 1.2B; OmniDocBench v1.6 96.87, PureDocBench, Wild-OmniDocBench"
+2608.17550,Code as Representation: A Compilable Parsing Paradigm for Academic Documents,Q5,exclude (full text),CADP (LaTeX + Python output) evaluated on its own CADP-Bench (iii)
+2608.18586,OmniHandwritingOCR: A Diagnostic Benchmark for Evaluating Multimodal LLMs in Handwritten OCR Scenarios,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2608.20840,KoViDoRe: A Benchmark for Korean Visual Document Retrieval,Q5,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2608.22366,When Do VLMs Help Arabic Manuscript OCR? A Cross-Dataset Study,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2608.22842,FinixDoc: Rethinking Financial Document Parsing Beyond Saturated Benchmarks,"Q1,Q5",include,FinixDoc-VL; 4B (Qwen3-VL-4B) core parser of an agentic system; OmniDocBench v1.5 overall 87.40 (borderline for criterion i)
+2608.22959,WildHandBench: A Benchmark for Handwritten Text Understanding that Challenges MLLMs and Humans,Q3,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2608.24976,A Comparative Evaluation of Digitization Pipelines for Historiographical Sources,Q1,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2608.28248,Synth-JDoc: Synthesizing a Japanese Document Image Dataset for OCR with Diverse Layouts and Embedded Images,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2608.28698,State-Conditioned Visual Evidence Retrieval for Fine-Grained Perception in Document Vision-Language Models,"Q1,Q5",exclude (title/abstract),"document VLM perception method for VQA, not a parser"
+2608.30616,OCR-Based Field Extraction for Archaeological Pottery Metadata: The CENTURIA Dataset,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2609.00232,Beyond Blind Compliance: Benchmarking Task Verification in OCR Reasoning,Q2,exclude (title/abstract),"OCR reasoning benchmark, not a parser"
+2609.03181,Jina-OCR-v1: Efficient Document Parsing with Speculative Decoding and Dense Verifiable Rewards,"Q1,Q2,Q3",include,Jina-OCR-v1; 3B/570M MoE (DeepSeek-OCR based); OmniDocBench v1.6 overall 91.14
+2609.03445,OCR-EDR: Rendering-Aware Diagnosis and Repair for Closed-Loop OCR Improvement,Q2,exclude (title/abstract),"diagnosis-and-repair framework around existing OCR models, not a parser"
+2609.03595,How Far Can Synthetic Data Take Thai OCR?,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2609.20423,WeVisDoc: From Coverage to Capability for Robust End-to-End Document Parsing,"Q3,Q4",include,WeVisDoc; 2B/4B; OmniDocBench v1.6 and PureDocBench
+2609.21351,PrismAlign: Prior-Steered Multi-View VLM Alignment for Hallucination-Robust Table OCR,"Q3,Q4",exclude (title/abstract),table-only component
+2609.22210,SALSA: Semi-Autonomous Literature Summarization Assistant,Q5,exclude (title/abstract),downstream retrieval/QA/RAG application
+2609.26638,"Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding","Q2,Q3",exclude (full text),GravityOCR (GLM-OCR derived) reports OmniDocBench v1.6 95.16 but does not state its parameter count (ii)
+2609.35796,Developing an OCR model for Extracting Information from Invoices with Korean Language,Q2,exclude (title/abstract),information-extraction or domain application
+2609.36136,Xiaomi-OCR-0 Technical Report,"Q1,Q2,Q3,Q4,Q5",include,"Xiaomi-OCR-0; 0.8B; OmniDocBench v1.6 96.83, Real5, Wild-OmniDocBench"
+2609.37712,PolyOCR-Venus: Unified OCR Foundation Models for Text-Centric Visual Intelligence,"Q3,Q4",include,PolyOCR-Venus; PolyOCR-2B OmniDocBench v1.6 88.12; PolyOCR-2.7B MDPBench 87.0 (size labels differ between tables); 9B variant out of scope
+2609.38282,Improving OCR Faithfulness via Gated and Attenuated On-Policy Distillation,Q3,exclude (full text),"GAD-RL is a post-training method study, not a released parser (i)"
+2610.11818,From Pixels to Structure: Lightweight Vision-Language Models for Document OCR and Structured JSON Extraction,Q2,exclude (full text),comparative study of existing lightweight VLMs (i)
+2610.15728,When Watermarks Turn Adversarial: Exposing Vulnerabilities in Document Understanding,Q3,exclude (title/abstract),"security/robustness study of OCR, not a parser"
+2610.18238,Heading Hierarchy Reconstruction for Complex and Long Documents with Level-Wise Multimodal Memory,"Q1,Q5",exclude (title/abstract),layout/reading-order component (heading hierarchy)
+2610.20335,"Read, Parse, Describe: Unified Document Parsing with Visual Element Description Generation","Q1,Q5",exclude (full text),Read-Parse-Describe is a dataset/benchmark contribution (i)
+2610.25235,"Evaluating Cloud and Self-Hosted OCR Systems for Arabic, English, and French Documents: Bounding Box Detection, Text Recognition, and Mathematical Expression Recognition",Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2610.25440,Design Considerations in Low-Resource Archival OCR: A Case Study in Lakota,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2610.31385,"A Task-Centric Survey of Long-Document Visual Question Answering: Taxonomy, Evolution, and Future Directions",Q5,exclude (title/abstract),"survey of long-document VQA, not a parser"
+2610.33004,Entity-Aware Evaluation of OCR Systems for Historical Document Transcription,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2610.33066,OvisOCR3 Technical Report,"Q1,Q3,Q4,Q5",include,"OvisOCR3; 0.8B; OmniDocBench v1.6 96.74, Real5, PureDocBench, MDPBench"
+2610.34148,MuSTEL: A Large-Scale Multilingual Synthetic Text-Line Image Dataset for OCR,Q2,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2610.35240,Reading Beyond OCR Noise: Robust Cross-Lingual RAG for Legislative Archives,Q2,exclude (title/abstract),downstream retrieval/QA/RAG application
+2610.39301,"Youtu-Parsing-Omni: One Encoder, One Schema, All Modalities",Q3,exclude (full text),Youtu-Parsing-Omni is 5B (ii)
+2610.39308,Unlimited OCR Works 2,"Q1,Q2",include,Unlimited-OCR 2; 3B-A0.5B; OmniDocBench v1.6 94.02
+2611.00078,From Zero to OCR: A Data-Centric Framework for Unsupported Low-Resource Scripts,Q2,exclude (title/abstract),language/script-specific or historical text OCR; no page-level markup parser
+2611.00092,OCRia-1 Technical Report,"Q1,Q5",exclude (full text),"OCRia-1 (4B) reports ParseBench and olmOCR-bench, not the required benchmarks (iii)"
+2611.00638,ElectroChemLLM: A Multimodal LLM Pipeline for High-Fidelity Electrochemical Informatics,Q5,exclude (title/abstract),information-extraction or domain application
+2611.04874,OCR in the Foundation Model Era: From Specialist Models to Unified Models,Q2,exclude (title/abstract),"survey (related work), not a parser"
+2611.05539,"Rewrite, Then Veto: Rewriter-Agnostic Edit Gating for LLM-Based Post-OCR Correction",Q2,exclude (title/abstract),"post-OCR correction or post-processing, not a page parser"
+2611.06449,AmbiHTMLBench: A Benchmark for HTML-based Visually Rich Document parsing,Q5,exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2611.10679,RankShift: Evaluating Ranking Instability Across Benchmark Dimensions in Document Parsing,"Q1,Q3,Q4,Q5",exclude (title/abstract),"benchmark, dataset, metric or evaluation study, not a parser model"
+2611.13609,Post-OCR Correction of Mixed-Script Uzbek Text: Byte-Level ByT5 with an Empirical Homoglyph Noise Matrix,Q2,exclude (title/abstract),"post-OCR correction or post-processing, not a page parser"
+2611.17400,ParseBench-2: Severity-Aware Evaluation of Document Parsing,"Q1,Q5",exclude (title/abstract),"benchmark (ParseBench-2), not a parser"
+2611.25506,Carry the Fine Print: Budget-Aware Visual Token Compression for Document OCR,"Q2,Q3",exclude (title/abstract),"visual-token compression method evaluated across existing backbones, not a parser"
+2611.27319,SAVIOR: Sample-efficient Adaptation of Vision-Language Models for OCR Representation,Q2,exclude (full text),SAVIOR is a data-curation method for financial OCR on Qwen2.5-VL; no required benchmark (i/iii)
+2611.27494,"Typhoon OCR 2: From Thai Document Transcription to Multilingual, Multi-Task OCR","Q2,Q3,Q4",include,Typhoon OCR 2; 2B and 0.8B; OmniDocBench v1.6 90.97 (2B) and Thai MDPBench
+2611.29760,DictaRashi: A State-of-the-Art OCR Model For Rashi Script,Q2,exclude (title/abstract),"script-specific text OCR, not a page parser"
+2611.32446,When Ink Meets Pixel: Intent-Aware OCR with VLMs for Human-Corrected Financial Documents,Q2,exclude (title/abstract),"intent-aware OCR for human-corrected financial documents, application"
+2611.32617,VenusOCR2.0: Towards Efficient and Effective Document Parsing,"Q1,Q3,Q5",include,VenusOCR2.0; 1B recognizer + external PP-DocLayoutV3; OmniDocBench v1.6 overall 96.45
+2611.38018,"OCRia-nano-1: Fast, Accurate CPU Parsing with 8.1M Parameters","Q1,Q5",exclude (full text),OCRia-nano-1 (8.1M CPU pipeline) reports ParseBench/olmOCR-bench only (iii)
+2511.19575,HunyuanOCR Technical Report,snowball (not retrieved by Q1-Q5),include,HunyuanOCR; 1B end-to-end; OmniDocBench (v1.5) overall 94.10. Missed by Q1-Q5: single-token title 'HunyuanOCR' does not match ti:OCR and the abstract lacks the phrase 'document parsing'
+2601.20552,DeepSeek-OCR 2: Visual Causal Flow,snowball (not retrieved by Q1-Q5),include,DeepSeek-OCR 2; 3B-A0.5B; OmniDocBench v1.5 overall 91.09. Missed by Q1-Q5 (abstract matches none of the query terms)
+2506.05218,MonkeyOCR: Document Parsing with a Structure-Recognition-Relation Triplet Paradigm,snowball (not retrieved by Q1-Q5),include,"MonkeyOCR; 3B LMM + DETR structure detector + relation model; OmniDocBench v1.5 overall 91.02 (arXiv v2, Table 12). Missed: single-token title"
+2505.14059,Dolphin: Document Image Parsing via Heterogeneous Anchor Prompting,snowball (not retrieved by Q1-Q5),exclude (full text),"Dolphin (322M) reports Fox-Page/Dolphin-Page only, no OmniDocBench overall in its own report (iii). Missed: abstract lacks query terms"
+2502.18443,olmOCR: Unlocking Trillions of Tokens in PDFs with Vision Language Models,snowball (not retrieved by Q1-Q5),exclude (full text),olmOCR is 7B (ii). Missed: single-token title

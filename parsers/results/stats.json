@@ -1,0 +1,2161 @@
+{
+ "models": {
+  "ovisocr3": {
+   "overall": 96.63061487527881,
+   "ci95": [
+    96.18816826964202,
+    97.01618731368796
+   ],
+   "text_edit": 0.027572197811405408,
+   "table_teds": 95.05190923622854,
+   "formula_cdm": 97.59715517074842
+  },
+  "ovisocr2": {
+   "overall": 96.52536685866924,
+   "ci95": [
+    96.0292101562005,
+    96.96235676712942
+   ],
+   "text_edit": 0.026520242379849512,
+   "table_teds": 94.73317902650686,
+   "formula_cdm": 97.49494578748582
+  },
+  "paddleocrvl16": {
+   "overall": 96.0774481383868,
+   "ci95": [
+    95.60558688945208,
+    96.48991243687163
+   ],
+   "text_edit": 0.04010198586050506,
+   "table_teds": 94.77424366581391,
+   "formula_cdm": 97.46829933539699
+  },
+  "mineru25pro": {
+   "overall": 95.72790770726931,
+   "ci95": [
+    95.16684715750097,
+    96.26660858595659
+   ],
+   "text_edit": 0.03355882597174775,
+   "table_teds": 93.48879933196963,
+   "formula_cdm": 97.05080638701305
+  },
+  "glmocr": {
+   "overall": 95.51709654631935,
+   "ci95": [
+    94.9528857689098,
+    96.00240352624866
+   ],
+   "text_edit": 0.03914018575601064,
+   "table_teds": 93.37697288236522,
+   "formula_cdm": 97.0883353321939
+  },
+  "wevisdoc": {
+   "overall": 95.12222181037536,
+   "ci95": [
+    94.28632324045911,
+    95.84524420156056
+   ],
+   "text_edit": 0.04179940384377501,
+   "table_teds": 92.67005064301573,
+   "formula_cdm": 96.87655517248787
+  },
+  "xiaomi_e2e": {
+   "overall": 91.20459528082336,
+   "ci95": [
+    90.11726882400409,
+    92.22783002871597
+   ],
+   "text_edit": 0.057580259800489975,
+   "table_teds": 84.08622332827889,
+   "formula_cdm": 95.2855884942402
+  },
+  "lightonocr2": {
+   "overall": 87.17070665335781,
+   "ci95": [
+    85.99217060291804,
+    88.29390822010764
+   ],
+   "text_edit": 0.13322023948552397,
+   "table_teds": 80.96562888506908,
+   "formula_cdm": 93.86851502355672
+  }
+ },
+ "pairs": {
+  "ovisocr3 - ovisocr2": {
+   "delta": 0.10524801660956484,
+   "ci95": [
+    -0.20017928020371017,
+    0.44340609790783847
+   ],
+   "p_le_0": 0.2515
+  },
+  "ovisocr2 - paddleocrvl16": {
+   "delta": 0.44791872028244484,
+   "ci95": [
+    -0.07092613129424698,
+    0.9571151141689224
+   ],
+   "p_le_0": 0.0435
+  },
+  "paddleocrvl16 - mineru25pro": {
+   "delta": 0.34954043111748945,
+   "ci95": [
+    -0.20071548750219,
+    0.8960937808069939
+   ],
+   "p_le_0": 0.1055
+  },
+  "mineru25pro - glmocr": {
+   "delta": 0.21081116094995878,
+   "ci95": [
+    -0.41863842269615253,
+    0.7932729057909299
+   ],
+   "p_le_0": 0.2425
+  },
+  "glmocr - wevisdoc": {
+   "delta": 0.39487473594398637,
+   "ci95": [
+    -0.38900237884100336,
+    1.2213326786484655
+   ],
+   "p_le_0": 0.15
+  },
+  "wevisdoc - xiaomi_e2e": {
+   "delta": 3.9176265295520096,
+   "ci95": [
+    2.798066874559594,
+    5.0424918577480495
+   ],
+   "p_le_0": 0.0
+  },
+  "xiaomi_e2e - lightonocr2": {
+   "delta": 4.033888627465544,
+   "ci95": [
+    2.656920025699389,
+    5.383110961359369
+   ],
+   "p_le_0": 0.0
+  }
+ },
+ "attributes": {
+  "data_source=book": {
+   "n": 276,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 96.61809070554818,
+    "ovisocr2": 96.60320522515474,
+    "paddleocrvl16": 96.65430445623406,
+    "mineru25pro": 96.64846837308625,
+    "glmocr": 95.92761148314462,
+    "wevisdoc": 95.53591800850724,
+    "xiaomi_e2e": 94.31460360414923,
+    "lightonocr2": 91.48376812721385
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 96.54105901849181,
+     "table": 96.36003149084272,
+     "formula": 96.95318160731006
+    },
+    "ovisocr2": {
+     "text": 95.99284939908488,
+     "table": 97.05669090526183,
+     "formula": 96.76007537111751
+    },
+    "paddleocrvl16": {
+     "text": 96.4932350902805,
+     "table": 96.68198043532911,
+     "formula": 96.78769784309257
+    },
+    "mineru25pro": {
+     "text": 96.97022841773918,
+     "table": 96.35571382805807,
+     "formula": 96.61946287346149
+    },
+    "glmocr": {
+     "text": 95.73676551755034,
+     "table": 96.21575862692427,
+     "formula": 95.83031030495924
+    },
+    "wevisdoc": {
+     "text": 94.82809980444854,
+     "table": 96.64158122616973,
+     "formula": 95.13807299490345
+    },
+    "xiaomi_e2e": {
+     "text": 95.82181965961566,
+     "table": 92.8539053241547,
+     "formula": 94.26808582867734
+    },
+    "lightonocr2": {
+     "text": 93.30321001954871,
+     "table": 89.60814698426233,
+     "formula": 91.53994737783047
+    }
+   },
+   "rank": [
+    "paddleocrvl16",
+    "mineru25pro",
+    "ovisocr3",
+    "ovisocr2",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "language=english": {
+   "n": 755,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 96.32164785711814,
+    "ovisocr2": 96.04193299546456,
+    "paddleocrvl16": 96.07981458070326,
+    "mineru25pro": 95.42349576841234,
+    "glmocr": 94.89797724861067,
+    "wevisdoc": 94.31654420081959,
+    "xiaomi_e2e": 91.91686993434108,
+    "lightonocr2": 88.566910365411
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.3576798997761,
+     "table": 92.96830244366112,
+     "formula": 98.63896122791722
+    },
+    "ovisocr2": {
+     "text": 97.59389539370241,
+     "table": 91.83268948685146,
+     "formula": 98.6992141058398
+    },
+    "paddleocrvl16": {
+     "text": 96.5655939986834,
+     "table": 93.08606023928549,
+     "formula": 98.58778950414084
+    },
+    "mineru25pro": {
+     "text": 97.35715609835424,
+     "table": 90.50678327484066,
+     "formula": 98.40654793204206
+    },
+    "glmocr": {
+     "text": 96.62290863453389,
+     "table": 89.82487216014614,
+     "formula": 98.24615095115199
+    },
+    "wevisdoc": {
+     "text": 96.21252833125514,
+     "table": 88.61606301410629,
+     "formula": 98.1210412570974
+    },
+    "xiaomi_e2e": {
+     "text": 95.26638052913879,
+     "table": 82.85545486639708,
+     "formula": 97.62877440748736
+    },
+    "lightonocr2": {
+     "text": 94.04682592594887,
+     "table": 75.14553916700049,
+     "formula": 96.50836600328368
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "paddleocrvl16",
+    "ovisocr2",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "layout=single_column": {
+   "n": 887,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 96.84929997406805,
+    "ovisocr2": 96.68327249574435,
+    "paddleocrvl16": 96.39783720795782,
+    "mineru25pro": 96.01464336769139,
+    "glmocr": 95.90129676481524,
+    "wevisdoc": 95.5308048492808,
+    "xiaomi_e2e": 93.434604928931,
+    "lightonocr2": 88.61669896624043
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.72363557502287,
+     "table": 95.44838755846288,
+     "formula": 97.37587678871837
+    },
+    "ovisocr2": {
+     "text": 97.59847452824656,
+     "table": 95.6304969284874,
+     "formula": 96.82084603049907
+    },
+    "paddleocrvl16": {
+     "text": 96.80255237585381,
+     "table": 95.10866393978901,
+     "formula": 97.28229530823064
+    },
+    "mineru25pro": {
+     "text": 96.91387517085168,
+     "table": 94.07963814224338,
+     "formula": 97.05041678997908
+    },
+    "glmocr": {
+     "text": 96.72796345292491,
+     "table": 93.6741151342183,
+     "formula": 97.30181170730253
+    },
+    "wevisdoc": {
+     "text": 96.77779941880704,
+     "table": 93.16583130148517,
+     "formula": 96.64878382755019
+    },
+    "xiaomi_e2e": {
+     "text": 96.68858116710823,
+     "table": 88.19671208318584,
+     "formula": 95.41852153649893
+    },
+    "lightonocr2": {
+     "text": 90.98599520952885,
+     "table": 80.92475805957254,
+     "formula": 93.93934362961986
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "subset=equation_hard": {
+   "n": 100,
+   "components": [
+    "text",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 94.12231978468876,
+    "ovisocr2": 94.06419332669383,
+    "paddleocrvl16": 92.92128295556,
+    "mineru25pro": 94.40098130876932,
+    "glmocr": 92.95320117112513,
+    "wevisdoc": 94.17069071311549,
+    "xiaomi_e2e": 94.534129256205,
+    "lightonocr2": 91.79853476271651
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 90.8590252378681,
+     "formula": 97.38561433150942
+    },
+    "ovisocr2": {
+     "text": 91.19582816284237,
+     "formula": 96.93255849054528
+    },
+    "paddleocrvl16": {
+     "text": 90.0727500439897,
+     "formula": 95.76981586713032
+    },
+    "mineru25pro": {
+     "text": 91.05507994158951,
+     "formula": 97.74688267594912
+    },
+    "glmocr": {
+     "text": 90.74912546634606,
+     "formula": 95.15727687590419
+    },
+    "wevisdoc": {
+     "text": 91.53918527073401,
+     "formula": 96.80219615549697
+    },
+    "xiaomi_e2e": {
+     "text": 91.92217082626362,
+     "formula": 97.14608768614637
+    },
+    "lightonocr2": {
+     "text": 89.31404391555115,
+     "formula": 94.28302560988189
+    }
+   },
+   "rank": [
+    "xiaomi_e2e",
+    "mineru25pro",
+    "wevisdoc",
+    "ovisocr3",
+    "ovisocr2",
+    "glmocr",
+    "paddleocrvl16",
+    "lightonocr2"
+   ]
+  },
+  "data_source=academic_literature": {
+   "n": 215,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 96.01755355838458,
+    "ovisocr2": 95.67501150781679,
+    "paddleocrvl16": 95.97124232522056,
+    "mineru25pro": 95.84841840455074,
+    "glmocr": 94.26862195997062,
+    "wevisdoc": 93.92077593544242,
+    "xiaomi_e2e": 95.06045852207039,
+    "lightonocr2": 85.14172509898965
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 96.87403976188115,
+     "table": 92.57491489644268,
+     "formula": 98.60370601682992
+    },
+    "ovisocr2": {
+     "text": 97.59382370923268,
+     "table": 91.09149879988003,
+     "formula": 98.33971201433762
+    },
+    "paddleocrvl16": {
+     "text": 96.82407522561634,
+     "table": 93.21631854209593,
+     "formula": 97.87333320794946
+    },
+    "mineru25pro": {
+     "text": 97.73291321973056,
+     "table": 90.92521475120148,
+     "formula": 98.88712724272018
+    },
+    "glmocr": {
+     "text": 97.08542753534887,
+     "table": 88.27923738202703,
+     "formula": 97.4412009625359
+    },
+    "wevisdoc": {
+     "text": 96.0505038527974,
+     "table": 88.39098165307092,
+     "formula": 97.32084230045893
+    },
+    "xiaomi_e2e": {
+     "text": 96.47160572433529,
+     "table": 89.41729948541446,
+     "formula": 99.29247035646142
+    },
+    "lightonocr2": {
+     "text": 93.05934526025493,
+     "table": 69.26707095803299,
+     "formula": 93.09875907868106
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "paddleocrvl16",
+    "mineru25pro",
+    "ovisocr2",
+    "xiaomi_e2e",
+    "glmocr",
+    "wevisdoc",
+    "lightonocr2"
+   ]
+  },
+  "language=simplified_chinese": {
+   "n": 765,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 96.12825442496074,
+    "ovisocr2": 95.99607782810146,
+    "paddleocrvl16": 95.38299030005481,
+    "mineru25pro": 95.15483091803883,
+    "glmocr": 95.13461609406102,
+    "wevisdoc": 94.61345917521793,
+    "xiaomi_e2e": 89.32715529800214,
+    "lightonocr2": 83.5845087290703
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.0366236787322,
+     "table": 96.35127201616449,
+     "formula": 94.99686757998556
+    },
+    "ovisocr2": {
+     "text": 97.11164772918825,
+     "table": 96.39014434072524,
+     "formula": 94.48644141439085
+    },
+    "paddleocrvl16": {
+     "text": 95.3299378913638,
+     "table": 96.14711578907199,
+     "formula": 94.67191721972866
+    },
+    "mineru25pro": {
+     "text": 96.44235084158058,
+     "table": 95.36436426883128,
+     "formula": 93.65777764370462
+    },
+    "glmocr": {
+     "text": 95.47160476305339,
+     "table": 95.52373456553646,
+     "formula": 94.40850895359321
+    },
+    "wevisdoc": {
+     "text": 95.40264160304956,
+     "table": 94.67740369051452,
+     "formula": 93.76033223208968
+    },
+    "xiaomi_e2e": {
+     "text": 92.91267309931489,
+     "table": 85.67022531348361,
+     "formula": 89.39856748120793
+    },
+    "lightonocr2": {
+     "text": 79.79598074896532,
+     "table": 83.58474112767256,
+     "formula": 87.37280431057299
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "data_source=note": {
+   "n": 118,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 93.78708336142023,
+    "ovisocr2": 92.699929466848,
+    "paddleocrvl16": 95.49189255288225,
+    "mineru25pro": 92.59632425780116,
+    "glmocr": 93.11513650382123,
+    "wevisdoc": 92.96924355103916,
+    "xiaomi_e2e": 92.3132872083394,
+    "lightonocr2": 69.0226544292996
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.12374683688715,
+     "table": 90.4504198859533
+    },
+    "ovisocr2": {
+     "text": 96.6614458485824,
+     "table": 88.73841308511359
+    },
+    "paddleocrvl16": {
+     "text": 96.64994603340415,
+     "table": 94.33383907236035
+    },
+    "mineru25pro": {
+     "text": 93.48367901591494,
+     "table": 91.70896949968737
+    },
+    "glmocr": {
+     "text": 96.7214419989892,
+     "table": 89.50883100865326
+    },
+    "wevisdoc": {
+     "text": 94.9094289831361,
+     "table": 91.02905811894222
+    },
+    "xiaomi_e2e": {
+     "text": 97.36520607467146,
+     "table": 87.26136834200736
+    },
+    "lightonocr2": {
+     "text": 70.80021311860713,
+     "table": 67.24509573999208
+    }
+   },
+   "rank": [
+    "paddleocrvl16",
+    "ovisocr3",
+    "glmocr",
+    "wevisdoc",
+    "ovisocr2",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "data_source=PPT2PDF": {
+   "n": 253,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 97.77303949988557,
+    "ovisocr2": 98.49353653696052,
+    "paddleocrvl16": 97.62786107915319,
+    "mineru25pro": 94.82905333423419,
+    "glmocr": 97.46834758845755,
+    "wevisdoc": 92.96487772970916,
+    "xiaomi_e2e": 93.56909853739302,
+    "lightonocr2": 94.31189150134811
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 98.82604052195285,
+     "table": 95.92774464437053,
+     "formula": 98.56533333333333
+    },
+    "ovisocr2": {
+     "text": 98.54178119109984,
+     "table": 98.60756056263887,
+     "formula": 98.33126785714286
+    },
+    "paddleocrvl16": {
+     "text": 97.03006157173408,
+     "table": 97.68173595143979,
+     "formula": 98.1717857142857
+    },
+    "mineru25pro": {
+     "text": 97.94482707549297,
+     "table": 91.35435078435248,
+     "formula": 95.18798214285715
+    },
+    "glmocr": {
+     "text": 97.32181765841166,
+     "table": 96.82782034505624,
+     "formula": 98.25540476190476
+    },
+    "wevisdoc": {
+     "text": 97.87785726787767,
+     "table": 84.78155568315456,
+     "formula": 96.23522023809524
+    },
+    "xiaomi_e2e": {
+     "text": 96.75783440212066,
+     "table": 89.43690168624889,
+     "formula": 94.5125595238095
+    },
+    "lightonocr2": {
+     "text": 94.95311850117177,
+     "table": 89.09603219334878,
+     "formula": 98.88652380952381
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "ovisocr3",
+    "paddleocrvl16",
+    "glmocr",
+    "mineru25pro",
+    "lightonocr2",
+    "xiaomi_e2e",
+    "wevisdoc"
+   ]
+  },
+  "layout=other_layout": {
+   "n": 372,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 95.47442173847718,
+    "ovisocr2": 95.01214423648224,
+    "paddleocrvl16": 93.16823202554792,
+    "mineru25pro": 92.933301413856,
+    "glmocr": 91.88634970818872,
+    "wevisdoc": 90.68147086943219,
+    "xiaomi_e2e": 84.6627485189859,
+    "lightonocr2": 75.47118147314448
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 95.95861616267271,
+     "table": 93.02977250954892,
+     "formula": 97.43487654320988
+    },
+    "ovisocr2": {
+     "text": 96.37936709255506,
+     "table": 90.54724198373474,
+     "formula": 98.10982363315695
+    },
+    "paddleocrvl16": {
+     "text": 93.251500661817,
+     "table": 91.04358533891235,
+     "formula": 95.20961007591443
+    },
+    "mineru25pro": {
+     "text": 94.83234927039737,
+     "table": 89.52391593530936,
+     "formula": 94.44363903586125
+    },
+    "glmocr": {
+     "text": 93.62825724806784,
+     "table": 90.45400175304151,
+     "formula": 91.57679012345677
+    },
+    "wevisdoc": {
+     "text": 92.86244141512589,
+     "table": 87.4777817138363,
+     "formula": 91.7041894793344
+    },
+    "xiaomi_e2e": {
+     "text": 87.20887721264981,
+     "table": 73.05384512267355,
+     "formula": 93.72552322163433
+    },
+    "lightonocr2": {
+     "text": 68.65897877818735,
+     "table": 69.37704282857838,
+     "formula": 88.37752281266773
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "data_source=colorful_textbook": {
+   "n": 159,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 97.09690528877512,
+    "ovisocr2": 96.32051092976586,
+    "paddleocrvl16": 95.46940164550558,
+    "mineru25pro": 95.54332056458414,
+    "glmocr": 94.6708359676749,
+    "wevisdoc": 96.37589328076375,
+    "xiaomi_e2e": 90.31332775673945,
+    "lightonocr2": 91.7638509354374
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 95.70409454179499,
+     "table": 96.70177757453034,
+     "formula": 98.88484375
+    },
+    "ovisocr2": {
+     "text": 95.89707221563751,
+     "table": 94.35607515699338,
+     "formula": 98.70838541666667
+    },
+    "paddleocrvl16": {
+     "text": 92.5726615258891,
+     "table": 96.41054341062762,
+     "formula": 97.42500000000001
+    },
+    "mineru25pro": {
+     "text": 94.55646915155967,
+     "table": 95.67057587552611,
+     "formula": 96.40291666666666
+    },
+    "glmocr": {
+     "text": 93.57312607974202,
+     "table": 96.18495473994933,
+     "formula": 94.25442708333334
+    },
+    "wevisdoc": {
+     "text": 93.90112099976537,
+     "table": 96.65926717585917,
+     "formula": 98.56729166666666
+    },
+    "xiaomi_e2e": {
+     "text": 93.00486197811736,
+     "table": 85.18470462543432,
+     "formula": 92.75041666666667
+    },
+    "lightonocr2": {
+     "text": 88.07889611291691,
+     "table": 91.41479211006201,
+     "formula": 95.79786458333334
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "wevisdoc",
+    "ovisocr2",
+    "mineru25pro",
+    "paddleocrvl16",
+    "glmocr",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ]
+  },
+  "layout=double_column": {
+   "n": 184,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 97.3287372075029,
+    "ovisocr2": 97.49460163454178,
+    "paddleocrvl16": 97.61270024316941,
+    "mineru25pro": 97.44944444451892,
+    "glmocr": 97.12786510991647,
+    "wevisdoc": 97.11096854572935,
+    "xiaomi_e2e": 84.5823338409517,
+    "lightonocr2": 94.4897892583354
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.85275398102475,
+     "table": 95.54054259236997,
+     "formula": 98.59291504911396
+    },
+    "ovisocr2": {
+     "text": 97.75370712159176,
+     "table": 96.01078653689234,
+     "formula": 98.71931124514126
+    },
+    "paddleocrvl16": {
+     "text": 96.46147023815055,
+     "table": 97.45781470124332,
+     "formula": 98.91881579011438
+    },
+    "mineru25pro": {
+     "text": 97.74975451008082,
+     "table": 96.48186925963773,
+     "formula": 98.11670956383817
+    },
+    "glmocr": {
+     "text": 96.98152589645085,
+     "table": 95.94183747682038,
+     "formula": 98.46023195647821
+    },
+    "wevisdoc": {
+     "text": 96.46671046649612,
+     "table": 95.7249949374478,
+     "formula": 99.1412002332441
+    },
+    "xiaomi_e2e": {
+     "text": 95.90720393636512,
+     "table": 62.21738835508774,
+     "formula": 95.62240923140224
+    },
+    "lightonocr2": {
+     "text": 94.27196269892875,
+     "table": 93.30272677733512,
+     "formula": 95.89467829874236
+    }
+   },
+   "rank": [
+    "paddleocrvl16",
+    "ovisocr2",
+    "mineru25pro",
+    "ovisocr3",
+    "glmocr",
+    "wevisdoc",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ]
+  },
+  "special_issue=colorful_backgroud": {
+   "n": 266,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 96.52251077522776,
+    "ovisocr2": 96.8555925366396,
+    "paddleocrvl16": 95.5807357171452,
+    "mineru25pro": 94.8822327677396,
+    "glmocr": 96.51400010394576,
+    "wevisdoc": 95.72647175116482,
+    "xiaomi_e2e": 89.92391169025821,
+    "lightonocr2": 91.02432803920385
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 98.33595672289987,
+     "table": 96.68237105732884,
+     "formula": 94.54920454545456
+    },
+    "ovisocr2": {
+     "text": 98.54971292136419,
+     "table": 96.31350949374945,
+     "formula": 95.70355519480519
+    },
+    "paddleocrvl16": {
+     "text": 95.82407745177916,
+     "table": 95.2065627883069,
+     "formula": 95.71156691134952
+    },
+    "mineru25pro": {
+     "text": 97.352626702833,
+     "table": 95.59228588610007,
+     "formula": 91.7017857142857
+    },
+    "glmocr": {
+     "text": 96.36443167770985,
+     "table": 96.07861300642185,
+     "formula": 97.09895562770562
+    },
+    "wevisdoc": {
+     "text": 96.57274307572801,
+     "table": 96.4456755656829,
+     "formula": 94.16099661208357
+    },
+    "xiaomi_e2e": {
+     "text": 95.49733223084236,
+     "table": 85.18516582694524,
+     "formula": 89.08923701298701
+    },
+    "lightonocr2": {
+     "text": 91.88809596848475,
+     "table": 91.12724110414283,
+     "formula": 90.05764704498401
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "ovisocr3",
+    "glmocr",
+    "wevisdoc",
+    "paddleocrvl16",
+    "mineru25pro",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ]
+  },
+  "layout=1andmore_column": {
+   "n": 155,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 97.11611458651875,
+    "ovisocr2": 96.98637195863598,
+    "paddleocrvl16": 96.96814833293945,
+    "mineru25pro": 96.28274194026149,
+    "glmocr": 96.36975849503314,
+    "wevisdoc": 96.67944432566918,
+    "xiaomi_e2e": 94.33357067080176,
+    "lightonocr2": 91.97654440333173
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 98.15204087116601,
+     "table": 94.7792335925545,
+     "formula": 98.41706929583574
+    },
+    "ovisocr2": {
+     "text": 98.71189548241695,
+     "table": 93.49992788336957,
+     "formula": 98.74729251012147
+    },
+    "paddleocrvl16": {
+     "text": 97.76740461906537,
+     "table": 95.18369543385461,
+     "formula": 97.95334494589841
+    },
+    "mineru25pro": {
+     "text": 98.35885434228739,
+     "table": 92.45457661373105,
+     "formula": 98.03479486476607
+    },
+    "glmocr": {
+     "text": 97.44707145127288,
+     "table": 93.1416503710237,
+     "formula": 98.52055366280284
+    },
+    "wevisdoc": {
+     "text": 97.50648000534295,
+     "table": 93.51705817216583,
+     "formula": 99.01479479949874
+    },
+    "xiaomi_e2e": {
+     "text": 97.44471300461511,
+     "table": 89.16590796487846,
+     "formula": 96.39009104291176
+    },
+    "lightonocr2": {
+     "text": 95.49684608836577,
+     "table": 85.00798899851715,
+     "formula": 95.42479812311227
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "wevisdoc",
+    "glmocr",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "subset=layout_hard": {
+   "n": 99,
+   "components": [
+    "text",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 97.76780489296695,
+    "ovisocr2": 97.16578810858185,
+    "paddleocrvl16": 96.45081137568076,
+    "mineru25pro": 95.78878363556211,
+    "glmocr": 94.48703776881129,
+    "wevisdoc": 94.41349441831247,
+    "xiaomi_e2e": 95.90621876339152,
+    "lightonocr2": 91.68148678676036
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 95.99971235003646,
+     "formula": 99.53589743589743
+    },
+    "ovisocr2": {
+     "text": 94.67956156514906,
+     "formula": 99.65201465201464
+    },
+    "paddleocrvl16": {
+     "text": 93.3580330077718,
+     "formula": 99.54358974358973
+    },
+    "mineru25pro": {
+     "text": 93.88367227722924,
+     "formula": 97.69389499389499
+    },
+    "glmocr": {
+     "text": 93.69275685630389,
+     "formula": 95.28131868131868
+    },
+    "wevisdoc": {
+     "text": 90.56087162050774,
+     "formula": 98.26611721611721
+    },
+    "xiaomi_e2e": {
+     "text": 93.67794424228974,
+     "formula": 98.1344932844933
+    },
+    "lightonocr2": {
+     "text": 87.00894426949142,
+     "formula": 96.3540293040293
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "xiaomi_e2e",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "lightonocr2"
+   ]
+  },
+  "data_source=magazine": {
+   "n": 149,
+   "components": [
+    "text"
+   ],
+   "scores": {
+    "ovisocr3": 98.2191944309043,
+    "ovisocr2": 98.76425316292311,
+    "paddleocrvl16": 95.26431103513126,
+    "mineru25pro": 97.79624307549317,
+    "glmocr": 96.66017357181323,
+    "wevisdoc": 98.28669915163229,
+    "xiaomi_e2e": 97.67782521132746,
+    "lightonocr2": 94.52223651266209
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 98.2191944309043
+    },
+    "ovisocr2": {
+     "text": 98.76425316292311
+    },
+    "paddleocrvl16": {
+     "text": 95.26431103513126
+    },
+    "mineru25pro": {
+     "text": 97.79624307549317
+    },
+    "glmocr": {
+     "text": 96.66017357181323
+    },
+    "wevisdoc": {
+     "text": 98.28669915163229
+    },
+    "xiaomi_e2e": {
+     "text": 97.67782521132746
+    },
+    "lightonocr2": {
+     "text": 94.52223651266209
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "wevisdoc",
+    "ovisocr3",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "glmocr",
+    "paddleocrvl16",
+    "lightonocr2"
+   ]
+  },
+  "language=en_ch_mixed": {
+   "n": 116,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 96.17489524918142,
+    "ovisocr2": 96.17883273423558,
+    "paddleocrvl16": 94.34264077551066,
+    "mineru25pro": 93.3029970102782,
+    "glmocr": 95.89794104734642,
+    "wevisdoc": 95.95823478150564,
+    "xiaomi_e2e": 84.95960395019998,
+    "lightonocr2": 84.10280227714176
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.75802586240256,
+     "table": 94.59176463596027
+    },
+    "ovisocr2": {
+     "text": 97.31007092277596,
+     "table": 95.04759454569519
+    },
+    "paddleocrvl16": {
+     "text": 96.92491239128505,
+     "table": 91.76036915973627
+    },
+    "mineru25pro": {
+     "text": 93.63581604526232,
+     "table": 92.97017797529409
+    },
+    "glmocr": {
+     "text": 97.18902677464084,
+     "table": 94.60685532005199
+    },
+    "wevisdoc": {
+     "text": 96.02373649443862,
+     "table": 95.89273306857264
+    },
+    "xiaomi_e2e": {
+     "text": 96.2910969996612,
+     "table": 73.62811090073873
+    },
+    "lightonocr2": {
+     "text": 83.1669151016093,
+     "table": 85.03868945267423
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "ovisocr3",
+    "wevisdoc",
+    "glmocr",
+    "paddleocrvl16",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "layout=three_column": {
+   "n": 53,
+   "components": [
+    "text"
+   ],
+   "scores": {
+    "ovisocr3": 94.05886281224647,
+    "ovisocr2": 94.8488573152848,
+    "paddleocrvl16": 95.72452213368314,
+    "mineru25pro": 96.24365209303339,
+    "glmocr": 96.2462691951087,
+    "wevisdoc": 94.53754295164705,
+    "xiaomi_e2e": 90.55562756719183,
+    "lightonocr2": 93.77530023794466
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 94.05886281224647
+    },
+    "ovisocr2": {
+     "text": 94.8488573152848
+    },
+    "paddleocrvl16": {
+     "text": 95.72452213368314
+    },
+    "mineru25pro": {
+     "text": 96.24365209303339
+    },
+    "glmocr": {
+     "text": 96.2462691951087
+    },
+    "wevisdoc": {
+     "text": 94.53754295164705
+    },
+    "xiaomi_e2e": {
+     "text": 90.55562756719183
+    },
+    "lightonocr2": {
+     "text": 93.77530023794466
+    }
+   },
+   "rank": [
+    "glmocr",
+    "mineru25pro",
+    "paddleocrvl16",
+    "ovisocr2",
+    "wevisdoc",
+    "ovisocr3",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ]
+  },
+  "data_source=exam_paper": {
+   "n": 193,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 97.71461019627135,
+    "ovisocr2": 98.04395686531569,
+    "paddleocrvl16": 96.68127429678792,
+    "mineru25pro": 96.69302830138248,
+    "glmocr": 97.10282329493698,
+    "wevisdoc": 96.9789207577269,
+    "xiaomi_e2e": 83.9893585019003,
+    "lightonocr2": 93.89876695729521
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 96.23899228889994,
+     "table": 98.42815989840967,
+     "formula": 98.47667840150444
+    },
+    "ovisocr2": {
+     "text": 96.67733296018311,
+     "table": 98.48911314295245,
+     "formula": 98.96542449281151
+    },
+    "paddleocrvl16": {
+     "text": 94.27751028586493,
+     "table": 97.26029361648648,
+     "formula": 98.50601898801233
+    },
+    "mineru25pro": {
+     "text": 95.00543031854897,
+     "table": 97.1734232582617,
+     "formula": 97.90023132733678
+    },
+    "glmocr": {
+     "text": 95.00644987943065,
+     "table": 97.42722212332457,
+     "formula": 98.87479788205577
+    },
+    "wevisdoc": {
+     "text": 95.28366989296508,
+     "table": 96.52883315459593,
+     "formula": 99.12425922561971
+    },
+    "xiaomi_e2e": {
+     "text": 93.8545332865367,
+     "table": 61.641422380609626,
+     "formula": 96.47211983855458
+    },
+    "lightonocr2": {
+     "text": 92.21981143188835,
+     "table": 93.30901211960372,
+     "formula": 96.16747732039357
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "ovisocr3",
+    "glmocr",
+    "wevisdoc",
+    "mineru25pro",
+    "paddleocrvl16",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ]
+  },
+  "data_source=research_report": {
+   "n": 132,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 97.94593171700618,
+    "ovisocr2": 97.90399155381789,
+    "paddleocrvl16": 96.95123907698057,
+    "mineru25pro": 96.8779182171493,
+    "glmocr": 97.05261246378768,
+    "wevisdoc": 97.0695559319741,
+    "xiaomi_e2e": 92.4886027676331,
+    "lightonocr2": 89.63491904758408
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 99.71409840396278,
+     "table": 96.17776503004958
+    },
+    "ovisocr2": {
+     "text": 99.61504156364023,
+     "table": 96.19294154399553
+    },
+    "paddleocrvl16": {
+     "text": 99.31960063217961,
+     "table": 94.58287752178153
+    },
+    "mineru25pro": {
+     "text": 99.59871566661738,
+     "table": 94.15712076768123
+    },
+    "glmocr": {
+     "text": 99.5168042173875,
+     "table": 94.58842071018788
+    },
+    "wevisdoc": {
+     "text": 99.50671250495299,
+     "table": 94.63239935899522
+    },
+    "xiaomi_e2e": {
+     "text": 97.5983346557308,
+     "table": 87.3788708795354
+    },
+    "lightonocr2": {
+     "text": 96.13735359777098,
+     "table": 83.13248449739716
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "wevisdoc",
+    "glmocr",
+    "paddleocrvl16",
+    "mineru25pro",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "subset=table_hard": {
+   "n": 97,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 96.5507151249121,
+    "ovisocr2": 96.17341848943501,
+    "paddleocrvl16": 96.35576298364523,
+    "mineru25pro": 94.62624795767837,
+    "glmocr": 94.3391469786271,
+    "wevisdoc": 93.04629639750644,
+    "xiaomi_e2e": 91.78292607849946,
+    "lightonocr2": 78.86982021268847
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 99.75069786129205,
+     "table": 93.35073238853214
+    },
+    "ovisocr2": {
+     "text": 99.78714176374282,
+     "table": 92.55969521512719
+    },
+    "paddleocrvl16": {
+     "text": 99.59886041769177,
+     "table": 93.1126655495987
+    },
+    "mineru25pro": {
+     "text": 99.706842178701,
+     "table": 89.54565373665574
+    },
+    "glmocr": {
+     "text": 99.64245053280062,
+     "table": 89.03584342445359
+    },
+    "wevisdoc": {
+     "text": 98.2819102134963,
+     "table": 87.81068258151659
+    },
+    "xiaomi_e2e": {
+     "text": 95.221725709935,
+     "table": 88.34412644706393
+    },
+    "lightonocr2": {
+     "text": 89.7614418328704,
+     "table": 67.97819859250654
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "paddleocrvl16",
+    "ovisocr2",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "special_issue=watermark": {
+   "n": 73,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 97.05239307429086,
+    "ovisocr2": 97.04645688012052,
+    "paddleocrvl16": 95.38860477319385,
+    "mineru25pro": 91.76690580567102,
+    "glmocr": 96.00705919475293,
+    "wevisdoc": 96.91246279884314,
+    "xiaomi_e2e": 82.03294784969371,
+    "lightonocr2": 86.50383646471248
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 96.90457690703127,
+     "table": 98.99310231584131,
+     "formula": 95.2595
+    },
+    "ovisocr2": {
+     "text": 97.07128474132544,
+     "table": 98.79508589903611,
+     "formula": 95.27300000000001
+    },
+    "paddleocrvl16": {
+     "text": 93.75628096189138,
+     "table": 97.38906234319745,
+     "formula": 95.02047101449274
+    },
+    "mineru25pro": {
+     "text": 95.3806624018911,
+     "table": 96.74122168178862,
+     "formula": 83.17883333333334
+    },
+    "glmocr": {
+     "text": 95.0232255827781,
+     "table": 96.40961866814739,
+     "formula": 96.58833333333334
+    },
+    "wevisdoc": {
+     "text": 96.27055428122048,
+     "table": 98.7944391877727,
+     "formula": 95.67239492753623
+    },
+    "xiaomi_e2e": {
+     "text": 93.53492060555187,
+     "table": 62.91283961019594,
+     "formula": 89.65108333333333
+    },
+    "lightonocr2": {
+     "text": 89.3551584555634,
+     "table": 90.24878934437115,
+     "formula": 79.90756159420289
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "wevisdoc",
+    "glmocr",
+    "paddleocrvl16",
+    "mineru25pro",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ]
+  },
+  "subset=v1.5": {
+   "n": 1355,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 96.96039458264237,
+    "ovisocr2": 96.95864934130843,
+    "paddleocrvl16": 96.6034183738435,
+    "mineru25pro": 96.1444309938817,
+    "glmocr": 96.36643317377049,
+    "wevisdoc": 95.90094290937259,
+    "xiaomi_e2e": 90.61252324391931,
+    "lightonocr2": 88.24824396502216
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.69793512732143,
+     "table": 95.63806988818907,
+     "formula": 97.54517873241659
+    },
+    "ovisocr2": {
+     "text": 97.89713614735682,
+     "table": 95.39630454146096,
+     "formula": 97.58250733510751
+    },
+    "paddleocrvl16": {
+     "text": 96.45537766940936,
+     "table": 95.28696546466345,
+     "formula": 98.06791198745766
+    },
+    "mineru25pro": {
+     "text": 97.12326419266753,
+     "table": 94.63410878558098,
+     "formula": 96.67592000339657
+    },
+    "glmocr": {
+     "text": 96.49127230424304,
+     "table": 94.58155562087389,
+     "formula": 98.02647159619454
+    },
+    "wevisdoc": {
+     "text": 96.41976517124795,
+     "table": 94.00817275962845,
+     "formula": 97.27489079724134
+    },
+    "xiaomi_e2e": {
+     "text": 94.41224717574218,
+     "table": 83.17137663060775,
+     "formula": 94.25394592540799
+    },
+    "lightonocr2": {
+     "text": 86.28355681834928,
+     "table": 84.48200845390741,
+     "formula": 93.97916662280976
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "glmocr",
+    "mineru25pro",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "special_issue=table_fewer_line": {
+   "n": 128,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 96.18943082175625,
+    "ovisocr2": 96.69790364322503,
+    "paddleocrvl16": 96.10405403758259,
+    "mineru25pro": 96.75680374772257,
+    "glmocr": 95.84611523643187,
+    "wevisdoc": 96.41131760988026,
+    "xiaomi_e2e": 92.74655961037053,
+    "lightonocr2": 86.9488522870095
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 98.31823515596481,
+     "table": 94.06062648754767
+    },
+    "ovisocr2": {
+     "text": 99.35445510104111,
+     "table": 94.04135218540894
+    },
+    "paddleocrvl16": {
+     "text": 98.64909823725915,
+     "table": 93.55900983790603
+    },
+    "mineru25pro": {
+     "text": 99.07666111404991,
+     "table": 94.43694638139523
+    },
+    "glmocr": {
+     "text": 98.64599123462338,
+     "table": 93.04623923824036
+    },
+    "wevisdoc": {
+     "text": 98.12373439673775,
+     "table": 94.69890082302277
+    },
+    "xiaomi_e2e": {
+     "text": 98.32999143126496,
+     "table": 87.1631277894761
+    },
+    "lightonocr2": {
+     "text": 93.33102896176449,
+     "table": 80.56667561225451
+    }
+   },
+   "rank": [
+    "mineru25pro",
+    "ovisocr2",
+    "wevisdoc",
+    "ovisocr3",
+    "paddleocrvl16",
+    "glmocr",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "special_issue=table_horizontal": {
+   "n": 332,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 97.2534775782218,
+    "ovisocr2": 97.22945767671867,
+    "paddleocrvl16": 96.77285204641902,
+    "mineru25pro": 96.46211122030194,
+    "glmocr": 96.33861534390259,
+    "wevisdoc": 95.78301273568286,
+    "xiaomi_e2e": 91.30099328167552,
+    "lightonocr2": 90.36624392182686
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.95383044451556,
+     "table": 96.81757122506107,
+     "formula": 96.98903106508877
+    },
+    "ovisocr2": {
+     "text": 98.65031217649627,
+     "table": 96.33987087056593,
+     "formula": 96.69818998309381
+    },
+    "paddleocrvl16": {
+     "text": 97.2069861095452,
+     "table": 95.78237870821282,
+     "formula": 97.32919132149901
+    },
+    "mineru25pro": {
+     "text": 98.14416823671496,
+     "table": 95.86167831514604,
+     "formula": 95.3804871090448
+    },
+    "glmocr": {
+     "text": 97.29895739941472,
+     "table": 95.60993632178307,
+     "formula": 96.10695231051001
+    },
+    "wevisdoc": {
+     "text": 96.77568279194159,
+     "table": 95.49496537565929,
+     "formula": 95.07839003944773
+    },
+    "xiaomi_e2e": {
+     "text": 96.44300616735106,
+     "table": 83.54607152213873,
+     "formula": 93.91390215553676
+    },
+    "lightonocr2": {
+     "text": 93.73947499553127,
+     "table": 87.07771055974925,
+     "formula": 90.28154621020008
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "special_issue=table_full_line": {
+   "n": 160,
+   "components": [
+    "text",
+    "table",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 97.98053903309619,
+    "ovisocr2": 97.9440801198582,
+    "paddleocrvl16": 97.1192684001034,
+    "mineru25pro": 96.07951394891957,
+    "glmocr": 95.885195724481,
+    "wevisdoc": 95.62124755156435,
+    "xiaomi_e2e": 89.53068207097931,
+    "lightonocr2": 92.16888002814481
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.29016819668502,
+     "table": 97.95808077073545,
+     "formula": 98.69336813186813
+    },
+    "ovisocr2": {
+     "text": 97.95308869836077,
+     "table": 97.65943188099405,
+     "formula": 98.21971978021978
+    },
+    "paddleocrvl16": {
+     "text": 95.5762132086483,
+     "table": 97.21829528836518,
+     "formula": 98.5632967032967
+    },
+    "mineru25pro": {
+     "text": 97.20516309238234,
+     "table": 96.56561379711144,
+     "formula": 94.46776495726496
+    },
+    "glmocr": {
+     "text": 95.90052686650132,
+     "table": 96.74412074650213,
+     "formula": 95.01093956043955
+    },
+    "wevisdoc": {
+     "text": 95.10623104218745,
+     "table": 96.05560379809778,
+     "formula": 95.70190781440782
+    },
+    "xiaomi_e2e": {
+     "text": 94.40489321331042,
+     "table": 77.95448450145905,
+     "formula": 96.2326684981685
+    },
+    "lightonocr2": {
+     "text": 93.62556924532197,
+     "table": 90.88004153508314,
+     "formula": 92.00102930402932
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "lightonocr2",
+    "xiaomi_e2e"
+   ]
+  },
+  "special_issue=table_span": {
+   "n": 111,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 96.18980615445224,
+    "ovisocr2": 97.44582338560834,
+    "paddleocrvl16": 96.19140276728342,
+    "mineru25pro": 97.27953004471715,
+    "glmocr": 96.20072026341037,
+    "wevisdoc": 95.54166815265995,
+    "xiaomi_e2e": 91.78662523383062,
+    "lightonocr2": 87.2977140764371
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 98.10105145105638,
+     "table": 94.27856085784809
+    },
+    "ovisocr2": {
+     "text": 99.35583763316883,
+     "table": 95.53580913804784
+    },
+    "paddleocrvl16": {
+     "text": 98.2137555586678,
+     "table": 94.16904997589903
+    },
+    "mineru25pro": {
+     "text": 99.33249329134256,
+     "table": 95.22656679809172
+    },
+    "glmocr": {
+     "text": 98.06040340151098,
+     "table": 94.34103712530975
+    },
+    "wevisdoc": {
+     "text": 96.76432549413629,
+     "table": 94.31901081118362
+    },
+    "xiaomi_e2e": {
+     "text": 97.69683735271263,
+     "table": 85.87641311494862
+    },
+    "lightonocr2": {
+     "text": 93.4241840985674,
+     "table": 81.1712440543068
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "mineru25pro",
+    "glmocr",
+    "paddleocrvl16",
+    "ovisocr3",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "special_issue=fuzzy_scan": {
+   "n": 30,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 98.42158988150376,
+    "ovisocr2": 98.36298759871717,
+    "paddleocrvl16": 97.16508061288212,
+    "mineru25pro": 97.74872836647623,
+    "glmocr": 97.78279450817776,
+    "wevisdoc": 91.5713719012804,
+    "xiaomi_e2e": 80.17798378646611,
+    "lightonocr2": 95.4316978455918
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.97893570679919,
+     "table": 98.86424405620835
+    },
+    "ovisocr2": {
+     "text": 98.03795769245255,
+     "table": 98.68801750498179
+    },
+    "paddleocrvl16": {
+     "text": 96.04812816843355,
+     "table": 98.28203305733068
+    },
+    "mineru25pro": {
+     "text": 96.90467732320879,
+     "table": 98.59277940974368
+    },
+    "glmocr": {
+     "text": 96.3671714947237,
+     "table": 99.19841752163181
+    },
+    "wevisdoc": {
+     "text": 94.0202222911504,
+     "table": 89.1225215114104
+    },
+    "xiaomi_e2e": {
+     "text": 96.50899945066651,
+     "table": 63.846968122265736
+    },
+    "lightonocr2": {
+     "text": 93.42315982379131,
+     "table": 97.4402358673923
+    }
+   },
+   "rank": [
+    "ovisocr3",
+    "ovisocr2",
+    "glmocr",
+    "mineru25pro",
+    "paddleocrvl16",
+    "lightonocr2",
+    "wevisdoc",
+    "xiaomi_e2e"
+   ]
+  },
+  "special_issue=None": {
+   "n": 515,
+   "components": [
+    "text",
+    "formula"
+   ],
+   "scores": {
+    "ovisocr3": 98.28969322212987,
+    "ovisocr2": 98.34136007769617,
+    "paddleocrvl16": 97.86637669731212,
+    "mineru25pro": 98.0058620367514,
+    "glmocr": 97.73497727209994,
+    "wevisdoc": 97.65240872966686,
+    "xiaomi_e2e": 95.8065249980964,
+    "lightonocr2": 95.50864658161433
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.64830830802568,
+     "formula": 98.93107813623408
+    },
+    "ovisocr2": {
+     "text": 97.72280799337791,
+     "formula": 98.95991216201442
+    },
+    "paddleocrvl16": {
+     "text": 96.68075242469888,
+     "formula": 99.05200096992537
+    },
+    "mineru25pro": {
+     "text": 97.71959134955699,
+     "formula": 98.2921327239458
+    },
+    "glmocr": {
+     "text": 96.788417769793,
+     "formula": 98.68153677440688
+    },
+    "wevisdoc": {
+     "text": 96.82886303322731,
+     "formula": 98.47595442610641
+    },
+    "xiaomi_e2e": {
+     "text": 95.41797493680468,
+     "formula": 96.19507505938813
+    },
+    "lightonocr2": {
+     "text": 94.30380877722601,
+     "formula": 96.71348438600265
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "ovisocr3",
+    "mineru25pro",
+    "paddleocrvl16",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "special_issue=table_with_formula": {
+   "n": 55,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 94.06912254641546,
+    "ovisocr2": 94.93870673986302,
+    "paddleocrvl16": 94.71639131128691,
+    "mineru25pro": 93.54166830597609,
+    "glmocr": 93.15825407167782,
+    "wevisdoc": 92.38975718907466,
+    "xiaomi_e2e": 91.53266254365577,
+    "lightonocr2": 88.46028355903223
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 97.00912433841955,
+     "table": 91.12912075441136
+    },
+    "ovisocr2": {
+     "text": 98.8995330242288,
+     "table": 90.97788045549726
+    },
+    "paddleocrvl16": {
+     "text": 96.82063267626799,
+     "table": 92.61214994630585
+    },
+    "mineru25pro": {
+     "text": 98.06859625811214,
+     "table": 89.01474035384005
+    },
+    "glmocr": {
+     "text": 97.20940936366785,
+     "table": 89.10709877968777
+    },
+    "wevisdoc": {
+     "text": 95.15658038549616,
+     "table": 89.62293399265317
+    },
+    "xiaomi_e2e": {
+     "text": 97.15167680047368,
+     "table": 85.91364828683787
+    },
+    "lightonocr2": {
+     "text": 95.2429143755518,
+     "table": 81.67765274251265
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "paddleocrvl16",
+    "ovisocr3",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "special_issue=table_omission_line": {
+   "n": 44,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 98.31534465903161,
+    "ovisocr2": 98.44944665202705,
+    "paddleocrvl16": 98.08981510157524,
+    "mineru25pro": 97.9736699773828,
+    "glmocr": 97.47007887050613,
+    "wevisdoc": 96.63513337282765,
+    "xiaomi_e2e": 95.89066141708379,
+    "lightonocr2": 91.20714384582251
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 99.40587462489341,
+     "table": 97.22481469316982
+    },
+    "ovisocr2": {
+     "text": 99.29190496012657,
+     "table": 97.60698834392753
+    },
+    "paddleocrvl16": {
+     "text": 99.38778675846216,
+     "table": 96.79184344468833
+    },
+    "mineru25pro": {
+     "text": 99.43005770650551,
+     "table": 96.51728224826009
+    },
+    "glmocr": {
+     "text": 98.84059257897363,
+     "table": 96.09956516203863
+    },
+    "wevisdoc": {
+     "text": 96.52546340026618,
+     "table": 96.74480334538913
+    },
+    "xiaomi_e2e": {
+     "text": 98.77175202168642,
+     "table": 93.00957081248116
+    },
+    "lightonocr2": {
+     "text": 94.79440129349328,
+     "table": 87.61988639815173
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "ovisocr3",
+    "paddleocrvl16",
+    "mineru25pro",
+    "glmocr",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  },
+  "data_source=newspaper": {
+   "n": 151,
+   "components": [
+    "text",
+    "table"
+   ],
+   "scores": {
+    "ovisocr3": 91.23835889981699,
+    "ovisocr2": 92.21491805138065,
+    "paddleocrvl16": 88.90482841761359,
+    "mineru25pro": 87.35170620624169,
+    "glmocr": 88.50220621711004,
+    "wevisdoc": 84.52355948700969,
+    "xiaomi_e2e": 61.018615380559936,
+    "lightonocr2": 47.12814663836794
+   },
+   "component_scores": {
+    "ovisocr3": {
+     "text": 96.58598552646079,
+     "table": 85.89073227317319
+    },
+    "ovisocr2": {
+     "text": 97.34153398718144,
+     "table": 87.08830211557986
+    },
+    "paddleocrvl16": {
+     "text": 96.01248768251094,
+     "table": 81.79716915271624
+    },
+    "mineru25pro": {
+     "text": 96.25798370776286,
+     "table": 78.44542870472053
+    },
+    "glmocr": {
+     "text": 94.04765938568451,
+     "table": 82.95675304853557
+    },
+    "wevisdoc": {
+     "text": 92.2262348619289,
+     "table": 76.82088411209048
+    },
+    "xiaomi_e2e": {
+     "text": 78.3986367981132,
+     "table": 43.63859396300667
+    },
+    "lightonocr2": {
+     "text": 44.685491837064326,
+     "table": 49.570801439671555
+    }
+   },
+   "rank": [
+    "ovisocr2",
+    "ovisocr3",
+    "paddleocrvl16",
+    "glmocr",
+    "mineru25pro",
+    "wevisdoc",
+    "xiaomi_e2e",
+    "lightonocr2"
+   ]
+  }
+ }
+}
