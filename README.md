@@ -66,8 +66,12 @@ This folder holds the arXiv queries, raw results, screening log, the provenance 
 
 ## Not included in this archive
 
-The per-page predictions (Markdown output for every page and system) and the per-sample evaluation files (`*_result.json`, read by `stats.py` and `stats2.py`) are too large for this repository. They are hosted at: **TODO: add link before publishing**.
+The archive does not include:
+- the per-page predictions (Markdown output for every page and system);
+- the per-sample evaluation files (`*_result.json`), which `stats.py` and `stats2.py` read.
+
+To re-run the analysis scripts, regenerate both with the recipes and evaluation above. The files in `results/` hold the outputs behind the paper's re-evaluation numbers (see the table above).
 
 ## License
 
-TODO: choose a license for the code before publishing. The predictions derive from third-party models and OmniDocBench pages, so check those licenses before redistributing them.
+No license has been chosen yet; until one is added, default copyright applies.
