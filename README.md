@@ -25,6 +25,7 @@ These are the artifacts for the IJCAI-27 survey submission *Beyond Leaderboard S
   - within-subset bootstrap;
   - repeat runs.
 - `pairs.py` prints all-pairs paired bootstrap differences.
+- `export_page_scores.py` writes the per-page scores of all twelve configurations to one CSV, using the same function as `stats.py`. It then reads the file back and checks it against the official outputs.
 
 **Per-configuration outputs.** `results/<system>/` holds the official metric output (`predictions_quick_match_metric_result.json`), the run summary, and wall-clock time. The configurations are:
 - first round: `ovisocr3`, `ovisocr2`, `paddleocrvl16`, `mineru25pro`, `glmocr`, `wevisdoc`, `xiaomi_e2e`, `lightonocr2`;
@@ -74,4 +75,4 @@ To re-run the analysis scripts, regenerate both with the recipes and evaluation 
 
 ## License
 
-No license has been chosen yet; until one is added, default copyright applies.
+The code and result files in this repository are released under the MIT License (see `LICENSE`). OmniDocBench and the evaluated parsers keep their own licenses.
